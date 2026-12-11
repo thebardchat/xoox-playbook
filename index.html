@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>&lt;XOOX&gt; İttifak Rehberi — Son Zombi Hayatta Kalan</title>
+<meta name="description" content="Last Z: Survival Shooter (Son Zombi Hayatta Kalan) oyunundaki &lt;XOOX&gt; ittifakı için kurallar, kontrol listeleri, haftalık plan ve etkinlik rehberi.">
+<meta name="theme-color" content="#0d0809">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:site_name" content="XOOX İttifak Rehberi">
+<meta property="og:title" content="&lt;XOOX&gt; İttifak Rehberi">
+<meta property="og:description" content="Kurallar, Saldırı Günü kontrol listesi, haftalık düello planı ve XOOX fragmanı. Last Z: Survival Shooter.">
+<meta property="og:url" content="https://thebardchat.github.io/xoox-playbook/">
+<meta property="og:image" content="https://thebardchat.github.io/xoox-playbook/assets/og-preview.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="XOOX sancağı ve Osmanlı / Atatürk portresiyle XOOX İttifak Rehberi kapağı">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="&lt;XOOX&gt; İttifak Rehberi">
+<meta name="twitter:description" content="Kurallar, Saldırı Günü kontrol listesi, haftalık düello planı ve XOOX fragmanı.">
+<meta name="twitter:image" content="https://thebardchat.github.io/xoox-playbook/assets/og-preview.jpg">
+<link rel="icon" href="assets/xoox-banner.webp">
+<style>
+  :root{
+    color-scheme:dark;
+    --bg:#100b0e; --card:#1b1217; --panel:#150e13; --line:#4b303c;
+    --text:#fff4f4; --muted:#d3bbc3; --accent:#ff8191; --gold:#f3c872;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:5.7rem}
+  body{margin:0;background:var(--bg);color:var(--text);
+    font:clamp(1rem,.97rem + .15vw,1.09rem)/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}
+  a{color:var(--accent);text-underline-offset:.18em}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+  header{padding:clamp(2.8rem,7vw,5rem) 1rem clamp(2.5rem,6vw,4rem);text-align:center;
+    border-block:4px solid var(--accent);border-bottom-width:1px;border-bottom-color:var(--line);
+    background:radial-gradient(ellipse at top,#59232f 0%,#27131d 50%,var(--bg) 100%)}
+  header h1{margin:0 0 .55rem;font-size:clamp(1.9rem,5.6vw,3.8rem);
+    line-height:1.07;letter-spacing:-.045em;text-wrap:balance;overflow-wrap:anywhere}
+  header h1 span{color:var(--accent)}
+  header p{margin:.38rem 0;color:var(--muted);text-wrap:balance}
+  header strong{color:var(--text)}
+  .tag{display:inline-block;margin-top:1.1rem;padding:.3rem .75rem;border:1px solid #9a5362;
+    border-radius:99px;color:var(--accent);font-size:.81rem;font-weight:650}
+  nav{position:sticky;top:0;z-index:5;background:var(--panel);border-bottom:1px solid var(--line);
+    display:flex;justify-content:safe center;gap:.38rem;overflow-x:auto;padding:.65rem max(1rem,calc((100% - 61rem)/2));white-space:nowrap;
+    scrollbar-width:thin;scrollbar-color:#855166 var(--panel)}
+  nav a{display:inline-flex;align-items:center;min-height:44px;flex:none;color:var(--text);text-decoration:none;
+    padding:0 .68rem;border-radius:.55rem;border:1px solid var(--line);font-size:.84rem;font-weight:620}
+  nav a:hover{background:#38212d;border-color:var(--accent)}
+  nav a:focus-visible{outline-offset:-3px}
+  main{max-width:63rem;margin:0 auto;padding:clamp(.9rem,3vw,1.8rem) 1rem 4rem}
+  section{margin:0 0 1.15rem;padding:clamp(1rem,3.3vw,2rem);background:var(--card);
+    border:1px solid var(--line);border-radius:1rem}
+  section:target{border-color:var(--accent)}
+  h2{margin:0 0 .65rem;font-size:clamp(1.38rem,3vw,1.92rem);line-height:1.2;color:var(--accent);text-wrap:balance}
+  h3{margin:1.15rem 0 .4rem;font-size:1.03rem;color:var(--gold)}
+  p{margin:.55rem 0 .85rem}
+  ul{padding-left:1.4rem;margin:.55rem 0}
+  li{margin:.3rem 0}
+  li::marker{color:var(--accent)}
+  .rule{border-left:4px solid var(--accent);padding:.75rem .9rem;background:#321922;border-radius:.35rem;font-weight:680}
+  .grid{display:grid;gap:.7rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr))}
+  .box{min-width:0;background:var(--panel);border:1px solid var(--line);border-radius:.72rem;padding:.85rem .95rem}
+  .box h3,.box p{margin:0}
+  .check{padding:0}
+  .check li{list-style:none;margin:.4rem 0}
+  .check label{display:flex;gap:.7rem;align-items:flex-start;cursor:pointer;min-height:44px;padding:.55rem .68rem;
+    border:1px solid var(--line);border-radius:.5rem;background:var(--panel)}
+  .check label:hover,.check label:focus-within{border-color:var(--accent)}
+  .check label:has(input:checked){background:#311b27;border-color:#a86175}
+  .check input{margin:.24rem 0 0;accent-color:var(--accent);width:1.12rem;height:1.12rem;flex:none}
+  .note{color:var(--muted);font-size:.94rem}
+  .test{display:inline-block;font-size:.72rem;padding:.06rem .45rem;border-radius:99px;border:1px solid #785a36;color:var(--gold);margin-left:.3rem}
+  .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;margin:.3rem .4rem .3rem 0;padding:.66rem .9rem;border-radius:.55rem;background:var(--accent);
+    color:#230b14;text-decoration:none;font-weight:700;border:1px solid transparent;font-size:.95rem}
+  .btn.alt{background:transparent;border-color:var(--accent);color:var(--accent)}
+  .btn[aria-disabled="true"]{opacity:.62;pointer-events:none}
+  button.reset{min-height:44px;background:var(--panel);border:1px solid #885668;color:var(--text);
+    padding:.35rem .72rem;border-radius:.5rem;cursor:pointer;margin-top:.6rem;font:inherit;font-size:.88rem}
+  button.reset:hover{border-color:var(--accent)}
+  iframe{width:100%;border:0;border-radius:.6rem;background:white;min-height:620px}
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:.65rem;margin:.9rem 0}
+  table{width:100%;min-width:22rem;border-collapse:collapse;font-size:.94rem}
+  .table-wrap.fit table{min-width:0}
+  th,td{padding:.6rem .75rem;border-bottom:1px solid var(--line);text-align:left}
+  th{color:var(--gold);background:var(--panel);font-size:.78rem;letter-spacing:.04em;text-transform:uppercase}
+  tbody tr:nth-child(even){background:rgba(255,255,255,.035)}
+  tbody tr:last-child td{border-bottom:0}
+  footer{text-align:center;color:var(--muted);font-size:.84rem;padding:1.6rem 1rem 2.3rem;border-top:1px solid var(--line)}
+  @media(max-width:30rem){
+    header{padding-inline:.9rem}
+    main{padding-inline:.75rem}
+    nav{padding-inline:.75rem}
+    .btn{width:100%;margin-right:0;text-align:center}
+  }
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+  :root{--bg:#10121b;--card:#191c28;--panel:#121520;--line:#3b4054;--text:#fff5ed;--muted:#cec5cf;--accent:#ffa59c;--gold:#ffd397}
+  body{background:radial-gradient(ellipse at 12% 12%,#231925,transparent 55%),var(--bg)}
+  .skip{position:fixed;top:.6rem;left:.7rem;z-index:20;transform:translateY(-180%);background:#111;padding:.6rem 1rem}
+  .skip:focus{transform:none}
+  header{position:relative;overflow:hidden;text-align:left;border-top:0;padding:clamp(1.3rem,4vw,3.2rem) 1rem;background:linear-gradient(130deg,#231424,#161725 56%,#261929)}
+  .header-art{position:absolute;inset:0;width:100%;height:100%;z-index:0;opacity:.8}
+  .header-video{position:fixed;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;opacity:0;transition:opacity 1.2s ease;pointer-events:none}
+  .header-video.on{opacity:1}
+  .snd{position:fixed;right:.7rem;top:.7rem;z-index:50;min-height:3.1rem;padding:.6rem 1.15rem;border-radius:999px;border:2px solid #ffe9a8;background:linear-gradient(180deg,#ff4d5e,#c4162a);color:#fff;font:800 1.05rem/1 inherit;font-family:inherit;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;box-shadow:0 4px 18px #000b,0 0 0 0 #ff4d5eaa;animation:snd-pulse 1.8s ease-out infinite}
+  @keyframes snd-pulse{to{box-shadow:0 4px 18px #000b,0 0 0 14px #ff4d5e00}}
+  @media(prefers-reduced-motion:reduce){.snd{animation:none}}
+  .snd[hidden]{display:none}
+  @media(prefers-reduced-motion:reduce){.header-video,.snd{display:none}}
+  .bat{transform-origin:center;animation:bat-bob 5s ease-in-out infinite alternate}
+  .bat.b2{animation-duration:6.2s;animation-delay:-1.1s}
+  .bat.b3{animation-duration:4.4s;animation-delay:-2.3s}
+  .bat.b4{animation-duration:5.6s;animation-delay:-.6s}
+  @keyframes bat-bob{from{transform:translateY(0)}to{transform:translateY(-9px)}}
+  @media(prefers-reduced-motion:reduce){.bat{animation:none}}
+  .hero{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.04fr);gap:clamp(1.2rem,4vw,3.1rem);align-items:center;max-width:72rem;margin:auto}
+  .eyebrow{margin:0 0 .8rem!important;font:700 .76rem/1.35 ui-monospace,monospace;letter-spacing:.16em;color:var(--gold)!important;text-transform:uppercase}
+  header h1{font-size:clamp(2.1rem,6vw,4.65rem);letter-spacing:-.058em;text-wrap:initial;margin:0;overflow-wrap:normal}
+  .logo{display:flex;align-items:center;gap:clamp(.8rem,2.4vw,1.3rem);margin:0 0 .9rem}
+  .emblem{width:clamp(4.2rem,11vw,5.6rem);height:auto;flex:none;filter:drop-shadow(0 4px 14px #ff4d5e55)}
+  .logo .eyebrow{margin:0!important}
+  .hero h1 span{display:block;font-size:.43em;letter-spacing:.13em;color:#ff4d5e;margin-bottom:.1em}
+  .hero h1 em{display:block;font-style:normal;color:var(--text);
+    background:linear-gradient(180deg,#fff4e0 25%,#ffd397 100%);-webkit-background-clip:text;background-clip:text;
+    -webkit-text-fill-color:transparent;padding-bottom:.08em}
+  .wordmark-rule{display:flex;align-items:center;gap:.6rem;margin:.55rem 0 0;max-width:30rem}
+  .wordmark-rule::before,.wordmark-rule::after{content:"";height:2px;flex:1;background:linear-gradient(90deg,#ff4d5e,#ffd39700)}
+  .wordmark-rule::before{background:linear-gradient(90deg,#ffd39700,#ff4d5e)}
+  .wordmark-rule svg{width:2.4rem;height:auto;fill:#ffd397;flex:none}
+  .hero p{max-width:34rem;text-wrap:initial}
+  .hero .lede{margin-top:1rem;font-size:clamp(1rem,2vw,1.24rem)}
+  .hero .tag{margin:.5rem 0;color:var(--gold);border-color:#916747}
+  .actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1rem}
+  .actions .btn{margin:0}
+  main{max-width:74rem}
+  #rule{border-left:4px solid var(--accent);background:linear-gradient(110deg,#382032,var(--card) 70%)}
+  .guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:.8rem;margin-top:1rem}
+  .guide-grid article{position:relative;min-width:0;padding:1rem;border:1px solid var(--line);border-radius:.75rem;background:var(--panel)}
+  .guide-grid h3{margin:.35rem 0}.guide-grid p{margin:.3rem 0 .7rem}
+  .step{display:inline-grid;place-items:center;width:2.35rem;height:2.35rem;border-radius:.4rem;background:#352338;color:var(--gold);font:700 .88rem ui-monospace,monospace;border:1px solid #72516b}
+  .route{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.45rem;padding:0;list-style:none}
+  .route li{margin:0;padding:.6rem;border:1px solid var(--line);border-radius:.45rem;background:var(--panel)}
+  .route strong{display:block;color:var(--gold)}
+  details{margin-top:1rem;padding:.65rem .85rem;border:1px solid var(--line);border-radius:.6rem}
+  summary{cursor:pointer;min-height:44px;align-content:center;color:var(--gold);font-weight:650}
+  .sources a{display:inline-block;padding:.3rem 0}
+  @media(max-width:46rem){.hero{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:repeat(2,minmax(0,1fr))}}
+  @media(max-width:27rem){.actions .btn{width:100%;text-align:center}.hero h1{overflow-wrap:anywhere}}
+ 
+  :root{--bg:#100d11;--card:#1d151b;--panel:#151015;--line:#50343d;--accent:#ffa09a;--gold:#ffd397}
+  body{background:radial-gradient(ellipse at 12% 12%,#2d1620,transparent 55%),var(--bg)}
+  header{background:linear-gradient(100deg,#1c1218ee 0%,#1c1218b8 45%,#210e1766 100%),url(assets/hero-bg.jpg) center 35%/cover #1c1218}
+  .week{columns:2;column-gap:2.2rem}.week li{break-inside:avoid;padding:.35rem 0}
+  .glossary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:.6rem}
+  .glossary div{padding:.65rem .8rem;border:1px solid var(--line);border-radius:.55rem;background:var(--panel)}
+  dt{color:var(--gold);font-weight:700}dd{margin:0;color:var(--muted)}
+  .fast-link{color:var(--gold);border-color:#976b53}
+  @media(max-width:46rem){.week{columns:1}}
+  @media print{
+    @page{margin:15mm}
+    body{background:white;color:black;font:11pt/1.3 system-ui,sans-serif}
+    body>header,body>nav,body>footer,.skip,.attack-fab,.sbar,.sres,main>section:not(#attack),.reset,.print-button{display:none!important}
+    main,#attack{padding:0;margin:0;border:0;background:white;max-width:none}
+    #attack h2,#attack h3,#attack .note{color:black}
+    .check label{background:white!important;color:black;border:0;min-height:0;padding:.2rem 0}
+    .check input{accent-color:black}
+    #attack .unofficial{background:white;border-color:black}
+    #attack .unofficial strong,#attack .unofficial span{color:black}
+  }
+
+  [hidden]{display:none!important}
+  .briefing{border:1px solid #6b4147;border-radius:1rem;background:linear-gradient(150deg,#2e1721,#160f16);padding:clamp(.8rem,2vw,1.25rem)}
+  .briefing h2{color:var(--text);font-size:clamp(1.3rem,3vw,2rem)}
+  .brief-steps{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+  .brief-steps li{margin:0;display:grid;grid-template-columns:2.8rem minmax(0,1fr);align-items:center;gap:.75rem;padding:.65rem;border:1px solid var(--line);border-left:3px solid #b97065;border-radius:.55rem;background:#1b131a}
+  .brief-steps svg{width:100%;max-width:2.45rem;height:auto;fill:none;stroke:var(--gold);stroke-width:2.7;stroke-linecap:round;stroke-linejoin:round}
+  .brief-label{display:block;font:700 .82rem/1.4 ui-monospace,monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--gold)}
+  .brief-steps p{font-size:.95rem;margin:.12rem 0 0;color:var(--muted)}
+  .field-label{display:block;font-weight:700;margin:.5rem 0 .2rem}
+  textarea{display:block;width:100%;min-height:11rem;resize:vertical;background:var(--panel);border:1px solid var(--line);color:var(--text);padding:.75rem;border-radius:.55rem;font:inherit}
+  #mailCopyStatus,#svsCopyStatus{margin-left:.45rem}
+  #svsMail{min-height:19rem}
+ 
+  .farm-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start;gap:1rem}
+  .farm-art{min-width:0;margin:0}.farm-art svg{display:block;width:100%;height:auto}
+  .farm-art figcaption{margin-top:.45rem}
+  .farm-layout .rule{margin-top:0}
+  @media(max-width:46rem){.farm-layout{grid-template-columns:minmax(0,1fr)}}
+
+  .icon-sprite{position:absolute;width:0;height:0;overflow:hidden}
+  .section-head{display:flex;align-items:flex-start;gap:.65rem;margin:0 0 .65rem}
+  .section-head h2{margin:0}
+  .section-head .eyebrow{margin:0 0 .3rem!important}
+  .h-icon{width:1.65rem;height:1.65rem;flex:none;margin-top:.2rem;color:var(--accent);
+    fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  .card-link{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
+
+
+  /* Cards and icons */
+  .section-head{align-items:center;gap:.8rem}
+  .h-icon{width:2.8rem;height:2.8rem;padding:.5rem;margin:0;border-radius:.65rem;background:#2a1820;
+    border:1px solid #7a4a57;color:var(--gold);stroke-width:1.7}
+  #rule .h-icon{background:#4a1f2c;border-color:var(--accent);color:var(--accent)}
+  .guide-grid article{border-top:3px solid #b97065;padding-right:1rem}
+  .guide-grid h3{padding-right:3rem}
+  .c-icon{position:absolute;top:.85rem;right:.85rem;width:2.4rem;height:2.4rem;padding:.45rem;border-radius:.55rem;
+    background:#2a1820;border:1px solid var(--line);color:var(--accent);fill:none;stroke:currentColor;
+    stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+  #job .box{position:relative;border-top:3px solid #b97065;padding:.85rem 3.6rem .85rem .95rem}
+  #job .box .c-icon{top:.7rem;right:.7rem}
+  #job .box h3{margin-bottom:.25rem}
+  .counter-art{margin:.9rem auto;max-width:22rem;text-align:center}
+  .counter-art svg{display:block;width:100%;height:auto}
+  .counter-art figcaption{margin-top:.3rem}
+  .radar-art{margin:.9rem auto;max-width:20rem;text-align:center}
+  .radar-art img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:.65rem}
+  .radar-art figcaption{margin-top:.4rem}
+  .poster{margin:.9rem auto;max-width:17rem}
+  .poster img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:.65rem;box-shadow:0 8px 26px #0009}
+  .card-link{margin-top:.1rem}
+  .card-link::after{content:" →";margin-left:.3rem}
+
+  .attack-fab{position:fixed;right:1rem;bottom:1rem;bottom:max(1rem,env(safe-area-inset-bottom));z-index:6;
+    display:inline-flex;align-items:center;gap:.4rem;min-height:44px;padding:.65rem 1.05rem;border-radius:99px;
+    background:var(--accent);color:#230b14;text-decoration:none;font-weight:750;font-size:.92rem;
+    box-shadow:0 10px 22px #090911a8;border:1px solid #ffb9bb}
+  .attack-fab:hover{background:#ffa3ad}
+  .attack-fab svg{width:1.05rem;height:1.05rem;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;
+    stroke-linecap:round;stroke-linejoin:round}
+  .attack-fab.is-hidden{display:none}
+
+  .unofficial{display:flex;align-items:center;gap:clamp(.8rem,3vw,1.3rem);margin:1rem 0 .6rem;padding:clamp(1rem,4vw,1.6rem);
+    border:4px solid var(--gold);border-radius:.8rem;background:repeating-linear-gradient(135deg,#3a1019 0 14px,#2a0b13 14px 28px)}
+  .unofficial svg{width:clamp(4.4rem,18vw,7rem);height:auto;flex:none}
+  .unofficial strong{display:block;font-size:clamp(1.45rem,6.4vw,2.5rem);line-height:1.1;letter-spacing:.01em;text-transform:uppercase;color:var(--gold)}
+  .unofficial span{display:block;margin-top:.4rem;font-size:clamp(1rem,3.6vw,1.2rem);color:var(--text)}
+  @media(max-width:26rem){.unofficial{flex-direction:column;text-align:center}}
+  @media(max-width:26rem){.attack-fab{right:.7rem;bottom:.7rem;padding:.6rem .85rem;font-size:.86rem}}
+  /* Trailer shows behind the whole page: panels turn see-through so it can be seen as you scroll */
+  html.vid body{background:transparent}
+  html.vid header{background:transparent}
+  html.vid .header-art{opacity:.55}
+  html.vid header .hero p{color:#f6eeef;text-shadow:0 1px 3px #000d,0 2px 14px #000b}
+  html.vid .logo{filter:drop-shadow(0 2px 8px #000a)}
+  html.vid section,html.vid #rule{background:#1b12177a;padding:clamp(.8rem,2.6vw,1.5rem);margin-bottom:.9rem;text-shadow:0 1px 2px #000b,0 0 10px #0009}
+  html.vid .box,html.vid .guide-grid article,html.vid .route li,html.vid .glossary div{background:#150e1399}
+  html.vid nav{background:#150e13cc}
+  html.vid footer{background:#100b0ed0}
+  @supports((backdrop-filter:blur(2px)) or (-webkit-backdrop-filter:blur(2px))){html.vid section{-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}}
+  @media(max-width:47.99rem){html.vid .logo{padding-right:8.4rem}}
+  /* Desktop layer: only screens 64rem+ wide. Phones are not touched. */
+  @media(min-width:64rem){
+    html{font-size:112.5%}
+    nav{flex-wrap:wrap;justify-content:center;overflow-x:visible;white-space:normal;gap:.3rem .35rem;padding:.5rem max(1rem,calc((100% - 74rem)/2))}
+    nav a{min-height:2.35rem;padding:0 .8rem;font-size:.82rem;transition:transform .15s,background .15s,border-color .15s}
+    nav a:hover{transform:translateY(-1px)}
+    main{max-width:78rem;padding-top:2rem}
+    section{padding:2rem 2.4rem;border-radius:1.15rem}
+    html.vid section,html.vid #rule{padding:1.7rem 2.2rem;margin-bottom:1.2rem}
+    section>p,section>ul,section>ol{max-width:62rem}
+    .guide-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .poster{max-width:20rem}
+    .box,.guide-grid article{transition:transform .18s,border-color .18s}
+    .box:hover,.guide-grid article:hover{transform:translateY(-2px);border-color:var(--accent)}
+    .sbar form{max-width:46rem}
+  }
+  /* Zombie Siege clip */
+  .clip{position:relative;margin:.9rem auto;max-width:34rem;border:1px solid var(--line);border-radius:.8rem;overflow:hidden;background:#000}
+  .clip img,.clip video{display:block;width:100%;height:auto}
+  .clip .play{position:absolute;inset:0;width:100%;border:0;padding:0;background:transparent;cursor:pointer;color:#fff}
+  .clip .play img{position:absolute;inset:0;height:100%;object-fit:cover}
+  .clip .go{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:.5rem;min-height:3.2rem;padding:.6rem 1.3rem;border-radius:999px;border:2px solid #ffe9a8;background:linear-gradient(180deg,#ff4d5e,#c4162a);font:800 1.05rem/1 inherit;font-family:inherit;box-shadow:0 6px 24px #000c;white-space:nowrap}
+  .clip .play:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+  .clip figcaption{padding:.6rem .8rem;font-size:.9rem;background:#150e13;color:var(--muted)}
+  .saga{margin:.9rem 0 0;padding:.75rem .9rem;border-left:4px solid var(--gold);background:#2a1820;border-radius:.35rem;font-weight:800;color:var(--gold);font-size:1.08rem}
+  .family{margin:1rem auto;max-width:46rem;border:1px solid var(--line);border-radius:.8rem;overflow:hidden;background:#150e13}
+  .family img{display:block;width:100%;height:auto}
+  .family figcaption{padding:.65rem .85rem;font-size:.95rem;color:var(--muted);text-align:center}
+  .family figcaption strong{color:var(--gold)}
+  .gal{margin:1.1rem auto 0;max-width:46rem}
+  .gal-track{display:flex;gap:.6rem;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;border-radius:.8rem}
+  .gal-track::-webkit-scrollbar{display:none}
+  .gal-track figure{flex:0 0 100%;scroll-snap-align:center;margin:0;border:1px solid var(--line);border-radius:.8rem;overflow:hidden;background:#150e13}
+  .gal-track img{display:block;width:100%;height:auto}
+  .gal-bar{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.5rem}
+  .gal-bar button{min-width:3rem;min-height:3rem;border-radius:999px;border:2px solid var(--gold);background:#2a1820;color:var(--gold);font:800 1.3rem/1 inherit;font-family:inherit;cursor:pointer}
+  .gal-bar button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .gal-count{color:var(--muted);font-size:.95rem;text-align:center;flex:1}
+  .gal-count strong{color:var(--gold)}
+  .gal.tall{max-width:26rem}
+  .gal.tall .gal-track img{background:#150e13}
+  /* Locked search bar */
+  .sbar{position:fixed;left:0;right:0;bottom:0;z-index:40;padding:.55rem .7rem calc(.55rem + env(safe-area-inset-bottom));background:#100b0ef2;border-top:1px solid var(--line);display:flex;justify-content:center}
+  .sbar form{display:flex;gap:.45rem;width:100%;max-width:40rem;margin:0}
+  .sbar input{flex:1;min-width:0;min-height:2.9rem;padding:.55rem .9rem;border-radius:999px;border:2px solid #895661;background:#1b1217;color:var(--text);font:inherit;font-size:1rem}
+  .sbar input:focus{outline:none;border-color:var(--gold)}
+  .sbar button{min-height:2.9rem;padding:0 1.05rem;border-radius:999px;border:0;background:#ff8f9c;color:#1a0c10;font:800 .95rem/1 inherit;font-family:inherit;cursor:pointer}
+  .sres{position:fixed;left:.7rem;right:.7rem;bottom:calc(4.1rem + env(safe-area-inset-bottom));z-index:41;max-width:40rem;margin:0 auto;max-height:58vh;overflow:auto;background:#150e13fa;border:1px solid #895661;border-radius:.8rem;box-shadow:0 10px 34px #000c;padding:.5rem}
+  .sres[hidden]{display:none}
+  .sres a.hit{display:block;padding:.65rem .7rem;border-radius:.55rem;color:var(--text);text-decoration:none;border:1px solid transparent}
+  .sres a.hit:hover,.sres a.hit:focus{background:#2a1a22;border-color:var(--line)}
+  .sres .t{display:block;font-weight:750;color:var(--gold)}
+  .sres .x{display:block;margin-top:.2rem;font-size:.9rem;color:var(--muted)}
+  .sres .none{margin:.4rem .6rem;color:var(--muted)}
+  .sres .ask{margin:.4rem .2rem .1rem;padding:.7rem;border-top:1px solid var(--line);text-align:center}
+  .sres .ask p{margin:0 0 .5rem;font-size:.92rem}
+  .sres .ask a{display:inline-block;padding:.65rem 1.1rem;border-radius:999px;background:linear-gradient(180deg,#ff4d5e,#c4162a);color:#fff;font-weight:800;text-decoration:none}
+  .attack-fab{bottom:5rem!important}
+  footer{padding-bottom:5.5rem}
+</style>
+<style>
+  :root{--bg:#0b0708;--card:#160c0eee;--panel:#110909;--line:#4d2a2b;--text:#fff6f0;--muted:#dcc4bf;--accent:#ff4d55;--gold:#f2c46d}
+  body{background:radial-gradient(ellipse at 15% 0%,#3a0f14 0%,transparent 55%),var(--bg)}
+  .header-video{filter:blur(16px) brightness(.38) saturate(1.2);transform:scale(1.15)}
+  .header-video.on{opacity:.95}
+  header{background:linear-gradient(100deg,#120709f2 0%,#160a0cc4 48%,#2a0b1066 100%),url(assets/hero-bg.jpg) center 30%/cover #120709}
+  html.vid header{background:linear-gradient(100deg,#0b0506cc 0%,#0b050688 55%,transparent 100%)}
+  .logo .banner{width:clamp(3.6rem,9vw,5rem);height:auto;border-radius:.4rem;box-shadow:0 6px 22px #000a,0 0 0 1px #f2c46d55}
+  .hero h1 span{color:var(--accent);letter-spacing:.08em}
+  .hero h1 em{background:linear-gradient(180deg,#fff3dc,#f2c46d);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .crescent{display:inline-block;color:var(--accent);margin-right:.35rem}
+  .showcase{display:grid;grid-template-columns:minmax(0,22rem) minmax(0,1fr);gap:clamp(1rem,3vw,2rem);align-items:start}
+  .vframe{position:relative;margin:0;padding:.55rem;border-radius:1.4rem;background:linear-gradient(160deg,#f2c46d,#8a1a22 45%,#2a0b10);box-shadow:0 18px 50px #000c,0 0 60px #c4182433}
+  .vframe video{display:block;width:100%;aspect-ratio:9/16;height:auto;border-radius:1rem;background:#000;object-fit:cover}
+  .vframe figcaption{margin:.5rem .3rem .1rem;color:#fff1de;font-size:.85rem;text-align:center}
+  .side-art{display:grid;gap:.9rem}
+  .side-art figure{margin:0;border:1px solid var(--line);border-radius:.9rem;overflow:hidden;background:#0d0708}
+  .side-art img{display:block;width:100%;height:auto}
+  .side-art figcaption{padding:.55rem .8rem;color:var(--muted);font-size:.88rem}
+  .banner-row{display:flex;gap:1rem;align-items:center}
+  .banner-row img{width:7.5rem;height:auto;border-radius:.5rem;flex:none;box-shadow:0 8px 24px #000b}
+  @media(max-width:46rem){.showcase{grid-template-columns:minmax(0,1fr)}.vframe{max-width:22rem;margin:0 auto}}
+  .days{display:grid;gap:.8rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,17rem),1fr));margin-top:.9rem}
+  .days figure{margin:0;border:1px solid var(--line);border-radius:.8rem;overflow:hidden;background:#0d0708}
+  .days img{display:block;width:100%;height:auto}
+  .guides{display:grid;gap:.9rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));margin-top:.9rem}
+  .guides figure{margin:0;border:1px solid var(--line);border-radius:.8rem;overflow:hidden;background:#0d0708}
+  .guides img{display:block;width:100%;height:auto}
+  .guides figcaption,.days figcaption{padding:.5rem .75rem;color:var(--muted);font-size:.86rem}
+  .wide-art{margin:.9rem auto;max-width:34rem;border:1px solid var(--line);border-radius:.8rem;overflow:hidden}
+  .wide-art img{display:block;width:100%;height:auto}
+  .btn.ghost{background:transparent;border:1px solid var(--gold);color:var(--gold)}
+</style>
+</head>
+<body>
+
+<svg class="icon-sprite" aria-hidden="true" focusable="false">
+<symbol id="i-rule" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 5-3 8.5-7 9-4-.5-7-4-7-9V6l7-3z"/><path d="M8.5 12l2.3 2.3L15.5 9.5"/></symbol>
+<symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M8 20h8M4 8h16M4 8l-2 5a3 3 0 0 0 6 0L6 8M20 8l-2 5a3 3 0 0 0 6 0l-2-5"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V3M5 4h12l-3 4 3 4H5"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="M3 6l9 7 9-7"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 5c-2-1.2-5-1.8-9-1.8v14.6c4 0 7 .6 9 1.8 2-1.2 5-1.8 9-1.8V3.2c-4 0-7 .6-9 1.8z"/><path d="M12 5v14.6"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.2 5 5.3.5-4 3.6 1.2 5.3L12 14.9 7.3 17.4l1.2-5.3-4-3.6 5.3-.5z"/></symbol>
+<symbol id="i-clipboard" viewBox="0 0 24 24"><path d="M9 3h6v3H9z"/><path d="M6 5h12v16H6z"/><path d="M9 10h6M9 14h6M9 18h3"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r=".6"/></symbol>
+<symbol id="i-sword" viewBox="0 0 24 24"><path d="M12 2v13M9 6h6M8 17l4 4 4-4M12 21v1.2"/></symbol>
+<symbol id="i-shield-alert" viewBox="0 0 24 24"><path d="M12 3l7 3v6c0 5-3 8.5-7 9-4-.5-7-4-7-9V6l7-3z"/><path d="M12 8.5v4.2"/><path d="M12 15.3h.01"/></symbol>
+<symbol id="i-leaf" viewBox="0 0 24 24"><path d="M12 21c-5-1-9-5-9-10 0-4 3-7 7-7 1 5 4 8 9 9-1 4-4 7-7 8z"/><path d="M6 18c3-3 6-7 7-12"/></symbol>
+<symbol id="i-calendar-check" viewBox="0 0 24 24"><path d="M4 5h16v15H4z"/><path d="M4 9h16M8 3v4M16 3v4M9 14l2 2 4-4.5"/></symbol>
+<symbol id="i-volcano" viewBox="0 0 24 24"><path d="M4 20h16L14.5 9.5 12 13l-2-2.8L4 20z"/><path d="M11.3 4.2l.7 2 .7-2"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.3-7-9.7A4.3 4.3 0 0 1 12 8a4.3 4.3 0 0 1 7 2.3C19 15.7 12 20 12 20z"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M5 6h2M9 6h10M5 12h2M9 12h10M5 18h2M9 18h10"/></symbol>
+<symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 4h16v11H9l-4 4v-4H4z"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.6 2.7-6 6-6s6 2.400 6 6"/><circle cx="17.500" cy="9" r="2.4"/><path d="M17 14.200c2.500.3 4 2.300 4 5.200"/></symbol>
+<symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7.500L12 3l9 4.500v9L12 21l-9-4.500z"/><path d="M3 7.500L12 12l9-4.500M12 12v9"/></symbol>
+</svg>
+
+<video class="header-video" id="heroVideo" autoplay muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-mp4="assets/trailer-bg.mp4"></video>
+<a class="skip" href="#main">Rehbere geç</a>
+<header>
+  <div class="hero">
+    <div>
+      <div class="logo">
+        <img class="banner" src="assets/xoox-banner.webp" width="483" height="724" alt="XOOX ittifak sancağı">
+        <p class="eyebrow">Son Zombi Hayatta Kalan / Last Z: Survival Shooter</p>
+      </div>
+      <h1><span>&lt;XOOX&gt;</span><em>İttifak Rehberi</em></h1>
+      <p class="lede">Keşif, toplu saldırı ve bir sonraki etkinliğe hazırlık için XOOX ittifakının oyun rehberi.</p>
+      <p><span class="tag">XOOX katılım kuralı: Karargâh Seviye 20+</span></p>
+      <div class="actions"><a class="btn" href="#fragman">&#9654; Fragmanı izle (sesli)</a><a class="btn alt" href="#attack">Saldırı Günü listesi</a></div>
+    </div>
+    <div class="briefing" aria-labelledby="brief-heading">
+  <p class="eyebrow">Saldırı Günü özeti</p>
+  <h2 id="brief-heading">Keşfet. Toplan. Raporla.</h2>
+  <ol class="brief-steps">
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="21" cy="21" r="12"/><path d="m30 30 11 11M21 14v14m-7-7h14"/></svg><div><span class="brief-label">01 / Keşif</span><p>Hedefi kontrol et. Farm yapıp yapmadığı belli değilse bekle.</p></div></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M11 42V7h26l-5 8 5 8H11m-4 19h12"/><circle cx="32" cy="34" r="5"/><path d="m37 34 4 0"/></svg><div><span class="brief-label">02 / Toplan</span><p>Başla komutunu tek bir komutan verir. Güçlü hedeflere tek başına vurulmaz.</p></div></li>
+    <li><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M13 7h16l7 7v27H13zM28 7v9h8M19 23h11m-11 6h11m-11 6h7"/></svg><div><span class="brief-label">03 / Raporla</span><p>Savaş raporunun ne gösterdiğini ve ekibin sıradaki adımını paylaş.</p></div></li>
+  </ol>
+</div>
+  </div>
+</header>
+
+<nav aria-label="Rehber bölümleri">
+  <a class="fast-link" href="#fragman">Fragman</a>
+  <a href="#rule">Kural</a>
+  <a href="#farming-rules">Farm Kuralları</a>
+  <a href="#new-player">Başlangıç</a>
+  <a href="#field-guide">Saha Rehberi</a>
+  <a href="#season-two">2. Sezon</a>
+  <a href="#event-desk">Etkinlik Masası</a>
+  <a href="#haftalik">Haftalık Plan</a>
+  <a href="#job">Görevimiz</a>
+  <a class="fast-link" href="#attack">Saldırı Günü</a>
+  <a href="#mail-brief">İttifak Postası</a>
+  <a href="#tanks">Tanklar</a>
+  <a href="#peace">Barış Günü</a>
+  <a href="#saturday">Cumartesi</a>
+  <a href="#volcano">Yanardağ Savaşı</a>
+  <a href="#zombie-siege">Zombi Kuşatması</a>
+  <a href="#cheetah">Çita Eklentileri</a>
+  <a href="#grass-feeders">Çim Ekibi</a>
+  <a href="#mud-team">Çamur Ekibi</a>
+  <a href="#stash">Zula</a>
+  <a href="#svs-mail">SVS Postası</a>
+  <a href="#readiness">Hazırlık</a>
+  <a href="#rehberler">Rehberler</a>
+  <a href="#karakterler">Karakterler</a>
+  <a href="#handbook">El Kitabı</a>
+  <a href="#lessons">Dersler</a>
+  <a href="#reference">Sözlük</a>
+  <a href="#grow">Büyü</a>
+  <a href="#feedback">Öneriler</a>
+</nav>
+
+<a class="attack-fab" id="attackFab" href="#attack">
+  <svg aria-hidden="true"><use href="#i-sword"/></svg>
+  Saldırı Günü
+</a>
+
+<div class="sres" id="sres" hidden aria-live="polite"></div>
+<div class="sbar" id="sbar" role="search"><form id="sform" autocomplete="off"><input id="sq" type="search" placeholder="Rehberde ara…" aria-label="Rehberde ara" enterkeyhint="search" maxlength="60"><button type="submit">Ara</button></form></div>
+<main id="main" tabindex="-1">
+
+<section id="fragman">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-star"/></svg><div><p class="eyebrow">Sesini aç</p><h2>XOOX Fragmanı</h2></div></div>
+  <div class="showcase">
+    <figure class="vframe">
+      <video id="trailer" controls playsinline preload="metadata" poster="assets/xoox-fragman-poster.jpg" width="720" height="1280">
+        <source src="assets/xoox-fragman.mp4" type="video/mp4">
+        Tarayıcın bu videoyu oynatamıyor. <a href="assets/xoox-fragman.mp4">Fragmanı indir</a>.
+      </video>
+      <figcaption>XOOX Türk savaş fragmanı · 57 sn · dikey</figcaption>
+    </figure>
+    <div class="side-art">
+      <div class="banner-row">
+        <img src="assets/xoox-banner.webp" width="483" height="724" loading="lazy" alt="Kırmızı sancak üzerinde mavi arma ve XOOX yazısı">
+        <div>
+          <p class="rule">Sancağımız tek: &lt;XOOX&gt;. Tek komutan, tek plan, tek ittifak.</p>
+          <p>Bu rehber, ittifak kurallarını, Saldırı Günü kontrol listesini ve haftalık düello planını telefonundan hızlıca açman için var.</p>
+        </div>
+      </div>
+      <figure>
+        <img src="assets/osmanli-ataturk.webp" width="962" height="779" loading="lazy" alt="Yarısı Osmanlı sarıklı, yarısı kalpaklı bir yüz; arkada İstanbul silueti ve Türk bayrağı.">
+        <figcaption>Köklerimizden güç alırız. Birlikte yaşar, öğrenir ve uyum sağlarız.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="rule">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-rule"/></svg><h2>İttifak Kuralı</h2></div>
+  <p class="rule">Farm yapmayan bir oyuncuyu veya ittifakı asla farmlama. Geri kalan herkes serbest hedeftir. Farmlanmayı da bekle, karşılık vermeyi de.</p>
+  <ul>
+    <li>Kimseye vurmadan önce mutlaka keşif yap.</li>
+    <li>Başkalarını farmlamıyorlarsa onlara dokunma.</li>
+    <li>Farm yapıyorlarsa serbest hedeftirler. Bize geri saldırmalarını bekle.</li>
+  </ul>
+</section>
+
+<section id="farming-rules">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-scale"/></svg><div><p class="eyebrow">XOOX ittifak politikası • taslak</p><h2>Farm Kuralları</h2></div></div>
+  <p><strong>Farmlamak</strong>, kaynak almak için başka bir oyuncunun oyundaki karargâhına saldırmak demektir. <strong>Kovan</strong> ise bir ittifakın üyelerinin bir arada durduğu karargâh kümesidir.</p>
+  <div class="farm-layout">
+    <figure class="farm-art"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 430" role="img" aria-labelledby="hive-art-title hive-art-desc">
+<title id="hive-art-title">Aynı anda kovan başına üç XOOX üyesi</title><desc id="hive-art-desc">Numaralı üç XOOX üyesi işareti bir ittifak kovanını gösteriyor. Kovanda örnek olarak beş karargâh var. Üye sınırı, kovandaki karargâh sayısı için bir sınır değildir.</desc>
+<defs>
+  <pattern id="hive-grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#6b4248" stroke-opacity=".35"/></pattern>
+  <g id="hive-hq"><path d="M-30 26v-49L0-40l30 17v49z" fill="#351d20" stroke="#f2c46d" stroke-width="2.4"/><path d="M-38-18 0-46l38 28M-15 4h13v13h-13zM7 26V-1h13v27" fill="none" stroke="#f2c46d" stroke-width="2.4"/></g>
+  <marker id="hive-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0l10 5-10 5z" fill="#ff4d55"/></marker>
+</defs>
+<rect x="1" y="1" width="598" height="428" rx="18" fill="#150b0c" stroke="#8a2a30" stroke-width="2"/>
+<rect x="9" y="9" width="582" height="412" rx="12" fill="url(#hive-grid)"/>
+<text x="32" y="45" fill="#f2c46d" font-size="19" letter-spacing="2" font-family="monospace" font-weight="bold">XOOX SAHA ŞEMASI</text>
+<rect x="219" y="69" width="341" height="267" rx="25" fill="#20100f" stroke="#c4383f" stroke-width="2" stroke-dasharray="9 7"/>
+<text x="243" y="103" fill="#ffb4a0" font-size="18" font-family="monospace" font-weight="bold">İTTİFAK KOVANI</text>
+<g fill="none" stroke="#ff4d55" stroke-width="2.5" marker-end="url(#hive-arrow)"><path d="M105 144h84"/><path d="M105 209h84"/><path d="M105 274h84"/></g>
+<g fill="#4b1d22" stroke="#f2c46d" stroke-width="2.5"><circle cx="77" cy="144" r="23"/><circle cx="77" cy="209" r="23"/><circle cx="77" cy="274" r="23"/></g>
+<g fill="#ffe3b5" font-family="sans-serif" font-size="23" font-weight="bold" text-anchor="middle"><text x="77" y="152">1</text><text x="77" y="217">2</text><text x="77" y="282">3</text></g>
+<use href="#hive-hq" x="287" y="169"/><use href="#hive-hq" x="389" y="169"/><use href="#hive-hq" x="491" y="169"/><use href="#hive-hq" x="336" y="266"/><use href="#hive-hq" x="444" y="266"/>
+<text x="32" y="378" fill="#ffe3b5" font-size="24" font-family="sans-serif" font-weight="bold">Aynı anda en fazla 3 XOOX üyesi</text>
+<text x="33" y="405" fill="#e4b8bd" font-size="16" font-family="sans-serif">Numaralı işaretlerin hepsi XOOX üyelerini gösterir.</text>
+</svg><figcaption class="note">Üç kişilik sınır, aynı kovanı aynı anda farmlayan XOOX üyelerini sayar.</figcaption></figure>
+    <div>
+      <p class="rule">Aynı kovanı aynı anda en fazla üç XOOX üyesi farmlayabilir.</p>
+      <ul>
+        <li>Hedefin karargâhını sıfırlama.</li>
+        <li>Bir ittifakta olmayan aktif oyuncuları, farm yapmadıkları sürece farmlama.</li>
+        <li>Farm yapmayan oyunculara dokunma.</li>
+        <li>Farm yapan ve oyundaki ittifak listesinde olmayan bir ittifak görürsen, incelenmesi için bir R4'e veya R5'e haber ver.</li>
+      </ul>
+      <p class="note"><span class="test">BEKLEMEDE</span> Hedef uygunluğu kuralının tamamı hâlâ R4 veya R5 onayı bekliyor. Bir hedefin uygun olduğundan emin değilsen bekle ve sor. Hedef listesini buraya yazma.</p>
+    </div>
+  </div>
+</section>
+
+<section id="new-player">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-flag"/></svg><div><p class="eyebrow">Buradan başla</p><h2>XOOX'taki İlk Haftan</h2></div></div>
+  <p>Bu bir alıştırma planı, zorunlu bir açılış takvimi değil. Kendi hızında ilerle ve oyunun hesabında gösterdiklerini kullan.</p>
+  <ol class="week">
+    <li><strong>1. Gün:</strong> İttifak kuralını ve güncel duyuruyu oku. İttifak sohbetini bul ve komutanın başla komutunu nasıl verdiğini sor.</li>
+    <li><strong>2. Gün:</strong> Bir hedef seç, örneğin bir sonraki karargâh yükseltmen. Gereksinimlerini aç ve sıradaki ön koşulu not et.</li>
+    <li><strong>3. Gün:</strong> Üzerinde çalışacağın bir diziliş seç. Malzeme harcamadan önce oyundaki grup (faction) ve yetenek açıklamalarını karşılaştır.</li>
+    <li><strong>4. Gün:</strong> Hastane kapasitesini, envanterini ve kullanmayı düşündüğün kalkanı kontrol et. Kalkana güvenmeden önce ayrıntılarını oku.</li>
+    <li><strong>5. Gün:</strong> Bir keşif raporu alıştırması yap. Raporun gösterdiğini tahmininden ayır. Hedefin durumu belirsizse bekle.</li>
+    <li><strong>6. Gün:</strong> Aktif etkinliğin kurallarını aç. Komutanın sana bir görevi varsa onun yönlendirmesiyle katıl. Etkinlik yoksa daha önceki bir savaş raporunu incele.</li>
+    <li><strong>7. Gün:</strong> İşine yarayan bir şeyi ve test edilecek bir soruyu yaz. Bir sonraki yükseltmeni seni neyin geride tuttuğuna göre seç.</li>
+  </ol>
+  <h3>SVS: ekibini bil</h3>
+  <p><strong>SVS</strong>, Sunucu vs Sunucu demektir. Ekip ikiye ayrılır. Hangi ekipte olduğunu komutana sor.</p>
+  <div class="grid">
+    <div class="box"><h3>Çim Ekibi</h3><p>Kalkanını açık tut. Otomatik Katıl'ı açık tut.</p><a class="card-link" href="#grass-feeders">Çim Ekibi planını oku</a></div>
+    <div class="box"><h3>Çamur Ekibi</h3><p>Bayrağı koru. Hedefleri tut. Başkentin etrafındaki çamurda savaş.</p><a class="card-link" href="#mud-team">Çamur Ekibi planını oku</a></div>
+  </div>
+</section>
+
+<section id="mail-brief">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-mail"/></svg><div><p class="eyebrow">Paylaşmaya hazır</p><h2>Saldırı Günü ittifak postası</h2></div></div>
+  <p>Bunu oyun içi postaya kopyala. Göndermeden önce komutanı ve saati doldur.</p>
+  <label class="field-label" for="allianceMail">Mesaj metni</label>
+  <textarea id="allianceMail" rows="7" readonly>XOOX SALDIRI GÜNÜ | Komutan: [isim veya görev] | Başlangıç: [Kıyamet Saati]
+KEŞİF: Hedefin farm yaptığını doğrula. Emin değilsen bekle ve sor. Farm yapmayanlara vurma.
+TOPLAN: Tek komutanı takip et. Güçlü hedeflere toplu saldırı aç, tek başına gitme.
+RAPORLA: Sonucu ve ekibin sıradaki adımını paylaş.
+Dost bir üsse saldırı varsa konumu ve varış süresini ittifak sohbetine yaz. Komutanın talimatını bekle.</textarea>
+  <button class="btn" id="copyAllianceMail" type="button">İttifak postasını kopyala</button>
+  <span class="note" id="mailCopyStatus" role="status" aria-live="polite"></span>
+</section>
+
+<section id="field-guide">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-book"/></svg><div><p class="eyebrow">XOOX üye eğitimi</p><h2>Saha Rehberi</h2></div></div>
+  <p>XOOX'ta yeni misin? Buradan başla. Bunlar Last Z: Survival Shooter için ittifakın planlama alışkanlıklarıdır, oyunun şartları değil.</p>
+  <div class="guide-grid">
+    <article><svg class="c-icon" aria-hidden="true"><use href="#i-flag"/></svg><span class="step" aria-hidden="true">01</span><h3>Katılmaya hazırlan</h3><p>İttifak kuralını ve günün oyun içi duyurusunu oku. Kimin komuta ettiğini, grubun ne yaptığını ve nerede bekleyeceğini sor. Toplu saldırıda yeniysen, kendin yönetmeden önce bir komutanın grubuna katıl.</p><a class="card-link" href="#rule">İttifak kuralını oku</a></article>
+    <article><svg class="c-icon" aria-hidden="true"><use href="#i-target"/></svg><span class="step" aria-hidden="true">02</span><h3>İşe yarar bir keşif raporu paylaş</h3><p>İttifak sohbetinde kısa tut: hedefin konumu, keşif raporunun gerçekten gösterdiği şey ve doğrulayamadığın şey. Güçlü görünen bir hedef saldırı izni değildir. Farm durumu belirsizse bekle ve sor.</p><a class="card-link" href="#attack">Saldırı Günü listesini aç</a></article>
+    <article><svg class="c-icon" aria-hidden="true"><use href="#i-shield-alert"/></svg><span class="step" aria-hidden="true">03</span><h3>Gelen saldırıya tepki ver</h3><p>İlk gören kişi kimin tehdit altında olduğunu ve (varsa) gösterilen varış süresini duyurur. Takviye, kalkan veya karşı saldırıya komutan karar verir. Durum değişince gruba haber ver; herkesi ayrı planlara gönderme.</p><a class="card-link" href="#tanks">Tank taktiğini incele</a></article>
+  </div>
+  <h3>Toplu saldırı karar yolu</h3>
+  <ol class="route"><li><strong>01 Keşif</strong>Hedefi kontrol et.</li><li><strong>02 Onay</strong>XOOX kuralını uygula. Emin değilsen bekle.</li><li><strong>03 Komut</strong>Tek komutanın başla demesini bekle.</li><li><strong>04 İnceleme</strong>Sonucun gerçekte ne gösterdiğini raporla.</li></ol>
+  <details><summary>Kopyalamaya hazır alıştırma mesajları</summary><p><strong>Keşif:</strong> “Hedef [oyun içi koordinat]. Keşif [doğrulanmış ayrıntı] gösteriyor. Farm durumu [doğrulandı / bilinmiyor]. Komutanı bekliyorum.”</p><p><strong>Gelen saldırı:</strong> “[oyun içi koordinat] noktasına saldırı geliyor, varış [oyunda gösterilen / bilinmiyor]. Komutan, takviye mi kalkan mı?”</p><p><strong>Sonra:</strong> “Hamle [toplu saldırı / takviye / bekle]. Sonuç [savaş raporunun gösterdiği]. Sıradaki kontrol [tek madde].”</p></details>
+</section>
+
+<section id="season-two">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-star"/></svg><div><p class="eyebrow">Sezon hazırlığı</p><h2>2. Sezon Başlangıç Kiti</h2></div></div>
+  <figure class="poster"><img src="assets/k-son-zombi.webp" width="720" height="1280" loading="lazy" alt="Afiş: Son Zombi Hayatta Kalan yazısı altında iki elinde parlayan kılıçlarla duran kaslı bir goril savaşçı."></figure>
+  <p class="rule">2. Sezon <strong>Kıyamet Saati ile 00:00</strong>'da (oyun içi sıfırlama) başlar.</p>
+  <p>Başlangıç geri sayımı, harita teması ve ilk hedef için oyundaki sezon panelini aç. Sezon numarası tek başına eyaletinin hangi haritayı, kaynakları veya açılımları alacağını söylemez.</p>
+  <div class="guide-grid">
+    <article><svg class="c-icon" aria-hidden="true"><use href="#i-calendar-check"/></svg><span class="step" aria-hidden="true">01</span><h3>Başlamadan önce</h3><p>Mevcut sezonun neyin aktarılacağını veya sona ereceğini söylediğini kontrol et. Yeni yükseltme gereksinimlerini öğrenene kadar isteğe bağlı eşyaları sakla. İttifak sohbetinde komutanı, oyun saatine göre başlangıcı ve ilk hedefi teyit et.</p></article>
+    <article><svg class="c-icon" aria-hidden="true"><use href="#i-star"/></svg><span class="step" aria-hidden="true">02</span><h3>Açıldığında</h3><p>Sezon eğitimini ilk hedefe kadar oku. İlk seferini göndermeden önce gereken kaynağı, sonraki adımı açan binayı veya araştırmayı ve varsa giriş şartını bul.</p></article>
+    <article><svg class="c-icon" aria-hidden="true"><use href="#i-clipboard"/></svg><span class="step" aria-hidden="true">03</span><h3>İlk turdan sonra</h3><p>Seni durduran tek bir engeli bildir: eksik kaynak, kilitli bina veya karşılanmamış giriş şartı. Hesap bilgilerini göstermeden oyundaki ifadeyi paylaş. Planı, ittifakın gerçekten tamamlayabileceği ilk hedefe göre ayarla.</p></article>
+  </div>
+  <details><summary>Haritan çöl rehberine uyuyorsa</summary><p><span class="test">OYUNDA DOĞRULA</span> Sezon panelinde çöl kaynak alanları görünüyorsa, sefere çıkmadan önce o alanın kaynağını ve direnç şartını kontrol et. Sabit bir kaynak oranını izlemek yerine bir sonraki binanın maliyetine bak ve gerekeni topla. Panelinde buz teması ya da farklı adlar görünüyorsa o eğitimi takip et.</p></details>
+  <details><summary>İttifak sohbeti için sezon başlangıç mesajı</summary><p>2. SEZON | Kıyamet Saati ile 00:00'da (oyun içi sıfırlama) başlıyor. Geri sayım ve harita teması için oyundaki sezon paneline bak. İlk hedef netleşene kadar isteğe bağlı harcamaları ve seferleri beklet. İlk engelini oyundaki ifadeyle ittifak sohbetine yaz. Ortak hedefler için komutanı takip et.</p></details>
+</section>
+
+<section id="event-desk">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-clipboard"/></svg><div><p class="eyebrow">Karar vermeden önce kontrol et</p><h2>Etkinlik Masası</h2></div></div>
+  <p>Güncel şartlar için oyundaki etkinlik ekranını kullan. İttifak eşya harcamadan veya sefer göndermeden önce bir kişi canlı kuralları okusun ve planı ittifak sohbetine yazsın.</p>
+  <div class="guide-grid">
+    <article><svg class="c-icon" aria-hidden="true"><use href="#i-sword"/></svg><span class="step" aria-hidden="true">01</span><h3>İttifak Düellosu</h3><p>Bugünün puan veren hamlelerini ve sıfırlama geri sayımını oku. İsteğe bağlı eşyaları gerçekten yetişebileceğin bir puan aralığına sakla. Savaştan önce o turda gösterilen rakibi, puanları ve ışınlanma kurallarını doğrula.</p><a class="card-link" href="#saturday">XOOX savaş günü planını gör</a></article>
+    <article><svg class="c-icon" aria-hidden="true"><use href="#i-volcano"/></svg><span class="step" aria-hidden="true">02</span><h3>Yanardağ Savaşı</h3><p>Etkinliğin eyaletinde açık olup olmadığını kontrol et, sonra giriş şartlarını, savaş aralığını, ödülleri ve bölge kısıtlamalarını doğrula. Kimseyi göndermeden önce bir hedef ve bir yedek belirle.</p><a class="card-link" href="#volcano">Yanardağ Savaşı özetini gör</a></article>
+    <article><svg class="c-icon" aria-hidden="true"><use href="#i-chat"/></svg><span class="step" aria-hidden="true">03</span><h3>Tek ve net bir özet yaz</h3><p>Tam etkinlik adını, oyun saatine göre başlangıcı, geri sayımı, komutanı ve tek bir hedefi yaz. Başlamadan hemen önce geri sayımı tekrar kontrol et. Önceki bir etkinlikten kopyalanmış sabit bir yerel saat dönüşümü kullanma.</p></article>
+  </div>
+  <details><summary>Örnek: harcamadan önce takvimi oku</summary><p>Örnek bir oyun içi takvimde, listelenen tema hem saat dilimleri hem de günler arasında değişti. Asker alım bileti veya kahraman deneyimi harcamadan önce aktif saat dilimini kontrol et ve puan kurallarını aç. Tema adı tek başına hangi hamlelerin puan verdiğini söylemez. Önceki bir turun ekran görüntüsünü değil, bugünün ekranını kullan.</p></details>
+  <details class="sources"><summary>Oyun kaynakları ve hâlâ kontrol edilmesi gerekenler</summary><p>Yayıncının herkese açık materyalleri oyunu ve oyunun ittifaklara, üs gelişimine, teknolojiye ve askerî ilerlemeye verdiği önemi doğruluyor. Ancak eyaletimiz için güncel sürümü, etkinlik takvimini veya ödülleri belirlemiyor. Değişken ayrıntılar için oyundaki kuralları kullan ve XOOX kurallarını ayrı tut.</p><ul><li><a href="https://last-z.com/">Resmî Last Z haberleri</a></li><li><a href="https://play.google.com/store/apps/details?hl=tr&amp;id=com.readygo.barrel.gp">Geliştiricinin Google Play'deki oyun tanıtımı</a></li></ul></details>
+</section>
+
+<section id="haftalik">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-calendar-check"/></svg><div><p class="eyebrow">Last Z · İttifak Düellosu haftası (Pzt–Cmt)</p><h2>Bugüne Kadar Biriktir</h2></div></div>
+  <p class="rule">Kural: Bir eşya yalnızca kendi gününde puan verir. Erken kullanırsan o puanı kaybedersin.</p>
+  <p>Her günün kartı neyi <strong>biriktireceğini</strong> ve o gün <strong>neyi yapacağını</strong> gösterir. <span class="test">OYUNDA DOĞRULA</span> Harcamadan önce düello ekranında bugünün puanlarını oku.</p>
+  <div class="days">
+    <figure><img src="assets/gun-1-pazartesi.webp" width="900" height="888" loading="lazy" alt="Pazartesi, 1. Gün Araç: taslakları, altın İngiliz anahtarlarını, araç mod sandıklarını, turuncu çip sandıklarını ve radar etkinliklerini biriktir. Sandıkları aç, radarı al, 04:00 / 16:00 arasında taslak ve anahtarları kullan."><figcaption>Pazartesi · Araç</figcaption></figure>
+    <figure><img src="assets/gun-2-sali.webp" width="900" height="926" loading="lazy" alt="Salı, 2. Gün Sığınak: inşaat hızlandırmaları, mülteci alım biletleri, ödül yenileme biletleri ve büyük bina geliştirmeleri. En büyük inşaatını 04:00 / 16:00 arasında başlat, mültecileri kurtar."><figcaption>Salı · Sığınak</figcaption></figure>
+    <figure><img src="assets/gun-3-carsamba.webp" width="900" height="695" loading="lazy" alt="Çarşamba, 3. Gün Araştırma: araştırma hızlandırmaları ve nişanlar. Önce turuncu şehirlerarası ticaret kamyonlarını gönder, sonra en büyük araştırmanda hızlandırmaları ve nişanları tüket."><figcaption>Çarşamba · Araştırma</figcaption></figure>
+    <figure><img src="assets/gun-5-cuma.webp" width="900" height="862" loading="lazy" alt="Cuma, 5. Gün Gelişim: eğitim, ek inşaat ve ek araştırma hızlandırmaları, radar etkinlikleri. Eğitebildiğin kadar asker eğit, saklanan radar ödüllerini al."><figcaption>Cuma · Gelişim</figcaption></figure>
+    <figure><img src="assets/gun-6-cumartesi.webp" width="900" height="696" loading="lazy" alt="Cumartesi, 6. Gün Düşman Avcısı: düşmanları yok et, turuncu aranan görevleri ve şehirlerarası ticaretler. Ödül yenileme biletlerini Salı için sakla. Hedefleri ittifakla koordine et."><figcaption>Cumartesi · Düşman Avcısı</figcaption></figure>
+  </div>
+  <div class="table-wrap fit"><table>
+    <thead><tr><th>Gün</th><th>Düello teması</th><th>Hazırlık</th></tr></thead>
+    <tbody>
+      <tr><td>Perşembe</td><td>Kahramanlar</td><td>Kahraman deneyimini kullan. Radarı Cuma için beklet.</td></tr>
+      <tr><td>Pazar</td><td>Düello yok</td><td>Dinlen, stok yap, radarı Pazartesi için beklet.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Oyun günleri Kıyamet Saati'ne (Apocalypse Time) göre işler: ABD Merkez Saati + 4 saat, yani Türkiye saatinden 5 saat geri. <span class="test">DOĞRULA</span></p>
+</section>
+
+<section id="job">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-target"/></svg><h2>Görevimiz</h2></div>
+  <p>XOOX; <strong>eğlenmek, büyümek ve savaşı başkalarına taşımak</strong> için kuruldu. Düşman karargâhlarına ve <strong>"Tanklara"</strong> (bize saldırmak için karargâhlarından çıkan düşman seferleri) saldırırız.</p>
+  <div class="grid">
+    <div class="box"><svg class="c-icon" aria-hidden="true"><use href="#i-heart"/></svg><h3>Eğlence</h3><p>Birlikte oyna, birbirine yardım et, bol bol gül.</p></div>
+    <div class="box"><svg class="c-icon" aria-hidden="true"><use href="#i-trend"/></svg><h3>Büyüme</h3><p>Her üyenin güçlenmesine yardım et. Daha büyük karargâh, daha fazla güç, daha büyük zaferler.</p></div>
+    <div class="box"><svg class="c-icon" aria-hidden="true"><use href="#i-sword"/></svg><h3>Savaş</h3><p>Birlikte toplan. Tek komutan. Zayıf noktalara vur. Kendi insanımızı koru.</p></div>
+  </div>
+  <figure class="wide-art"><img src="assets/osmanli-ataturk.webp" width="962" height="779" loading="lazy" alt="Osmanlı ve Atatürk yüzlerinin birleştiği portre, arkada İstanbul ve Türk bayrağı."></figure>
+</section>
+
+<section id="attack">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-sword"/></svg><h2>Saldırı Günü Kontrol Listesi</h2></div>
+  <figure class="poster"><img src="assets/k-ejderha.webp" width="720" height="720" loading="lazy" alt="Afiş: arkasında kanatlı bir ejderha ve alevler olan, ağır zırhlı ve silahlı bir asker."></figure>
+  <p class="note">İşaretlemek için kutuya dokun. İşaretlerin yalnızca kendi telefonunda kaydedilir.</p>
+
+  <h3>Saldırıdan önce</h3>
+  <ul class="check">
+    <li><label><input type="checkbox"> Hastaneni boşalt.</label></li>
+    <li><label><input type="checkbox"> Otomatik Dönüş'ü (Auto Return) aç.</label></li>
+    <li><label><input type="checkbox"> Hedefe keşif yap. Askerlerini kontrol et.</label></li>
+    <li><label><input type="checkbox"> Yalnızca farm yapan oyunculara vur. Farm yapmayanlara asla vurma.</label></li>
+    <li><label><input type="checkbox"> Tek bir komutan seç (lider veya bir R4). Herkes komutanı takip eder.</label></li>
+    <li><label><input type="checkbox"> Savaş Çılgınlığı'nı (War Frenzy) ve Şanslı Gül'ü (Lucky Rose) saldırıdan hemen önce kullan.</label></li>
+  </ul>
+  <p class="note"><strong>Şanslı Gül:</strong> Doğru sayıda sarı gül hediye etmek sana bir güçlendirme (buff) verir. Sayı her zaman aynı değildir. Bulmanın iki yolu var:</p>
+  <ol class="note">
+    <li>Sayıyı tahmin et ve hediye et.</li>
+    <li>Aşağıdaki Şanslı Gül takipçisine bak. Oyuncular sayıyı bulunca orada paylaşılır.</li>
+  </ol>
+  <div class="unofficial" role="note">
+    <svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 6 61 57H3z" fill="#1c1010" stroke="#f2c46d" stroke-width="4" stroke-linejoin="round"/><path d="M32 24v17" stroke="#ff4d55" stroke-width="6" stroke-linecap="round"/><circle cx="32" cy="49" r="3.6" fill="#ff4d55"/></svg>
+    <div><strong>RESMÎ OYUN KAYNAĞI DEĞİLDİR</strong><span>Aşağıdaki bağlantı hayranların yaptığı bir siteye gider. Oyun şirketine ait değildir.</span></div>
+  </div>
+  <a class="btn alt" href="https://ztools.co.uk/tools/lucky-rose/" target="_blank" rel="noopener noreferrer">Şanslı Gül takipçisini aç (hayran sitesi, İngilizce)</a>
+  <p class="note"><span class="test">DOĞRULA</span> Sayı, güçlendirme ve süre değişir. Hediye etmeden önce oyunda kontrol et.</p>
+
+  <h3>Saldırı sırasında</h3>
+  <ul class="check">
+    <li><label><input type="checkbox"> Güçlü hedeflere toplu saldırı aç. Güçlü hedeflere tek başına saldırma.</label></li>
+    <li><label><input type="checkbox"> Komutanın belirlediği grup büyüklüğüne ve kaynak önceliklerine uy.</label></li>
+    <li><label><input type="checkbox"> Aynı gruptan en güçlü ekibini (F1) kullan.</label></li>
+    <li><label><input type="checkbox"> Saldırı altındaki dostlarına takviye gönder.</label></li>
+    <li><label><input type="checkbox"> Karargâhından çıkan düşman seferlerini duyur ki karşılık verebilelim.</label></li>
+  </ul>
+
+  <h3>Saldırıdan sonra</h3>
+  <ul class="check">
+    <li><label><input type="checkbox"> Küçük gruplar hâlinde iyileştir.</label></li>
+    <li><label><input type="checkbox"> Ne kadar açıkta olduğunu kontrol et; çevrim dışı olacaksan oyundaki güncel kalkan kurallarına göre kalkanını aç.</label></li>
+    <li><label><input type="checkbox"> Gördüklerini ittifaka söyle: hedef, güç, kalkan.</label></li>
+  </ul>
+  <button class="reset" id="resetChecks">Tüm işaretleri temizle</button>
+  <button class="reset print-button" id="printChecklist">Listeyi yazdır</button>
+</section>
+
+<section id="tanks">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-shield-alert"/></svg><h2>"Tanklarla" Başa Çıkmak</h2></div>
+  <p>Tanklar, bize saldırmak için karargâhlarından çıkan düşman seferleridir. Hem en büyük tehlikemiz hem de en iyi fırsatımızdır.</p>
+  <ul>
+    <li><strong>Hızlı duyur.</strong> Kime, nerede vurulduğunu ve kaç asker geldiğini yaz.</li>
+    <li><strong>Takviye gönder.</strong> Saldırıya uğrayan üyeye asker gönder ki saldırganlar daha büyük bir duvarla karşılaşsın.</li>
+    <li><strong>Karşı toplu saldırı.</strong> Askerlerini yeni dışarı göndermiş bir karargâh daha zayıftır. En güçlü oyuncularla ona toplu saldırı aç.</li>
+    <li><strong>Küçükleri koru.</strong> Yeni ve zayıf üyeler kalkan açmalı.</li>
+    <li><strong>Hastaneleri boş tut</strong> ve yoğun saldırı altındayken kalkan kullan.</li>
+    <li><strong>Gruba karşı oyna.</strong> Güncel eşleşme bilgilerini ve savaş raporlarını kontrol et.</li>
+  </ul>
+  <p class="note">Oyunda test edilmesi gerekiyor <span class="test">TEST</span> Bir sefere haritadayken vurabilir miyiz, bedeli nedir? Bulduklarını ittifak sohbetinde paylaş.</p>
+</section>
+
+<section id="peace">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-leaf"/></svg><h2>Barış Günü</h2></div>
+  <p class="rule">Kimseye saldırma. Yalnızca seçili sunucunu yağmala.</p>
+  <ul>
+    <li>Askerlerini iyileştir ve hastane kapasiteni yeniden aç.</li>
+    <li>Yükselt: karargâh, kahramanlar, teknoloji.</li>
+    <li>Sonraki saldırı günü için hedeflere keşif yap. Kimin farm yapıp kimin yapmadığını not et.</li>
+    <li>Yeni üyelerin büyümesine yardım et.</li>
+    <li>Sonraki savaş için komutanı ve hedefleri belirle.</li>
+  </ul>
+</section>
+
+<section id="saturday">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-calendar-check"/></svg><h2>Cumartesi Savaş Planı</h2></div>
+  <figure class="poster"><img src="assets/k-kilicli.webp" width="720" height="1280" loading="lazy" alt="Afiş: yıkık bir şehirde iki kılıcıyla saldırıya geçen uzun saçlı bir savaşçı."></figure>
+  <p>İttifak Düellosu bir Cumartesi savaş turu gösterdiğinde bu XOOX planını kullan. Günü, geçerli hamleleri, puanları ve ışınlanma kurallarını güncel etkinlik ekranından teyit et.</p>
+  <ul>
+    <li>Gün başlamadan herkes çevrim içi, dinlenmiş ve iyileşmiş olsun.</li>
+    <li>Tek komutan. Tek plan. Güçlü hedeflere toplu saldırı.</li>
+    <li>Plan önde olanı korumaksa, kalkan kullanmadan önce süresini ve kısıtlamalarını doğrula.</li>
+    <li>Etkinlik ekranındaki en az katılım şartını kontrol et ve kimlerin çevrim içi olabileceğini teyit et. <span class="test">OYUNDA KONTROL ET</span></li>
+  </ul>
+  <div class="box" id="free-teleport">
+    <h3>Düşman Avcısı Günü'nde ücretsiz ışınlanma</h3>
+    <p>Ücretsiz alabileceğin bir ışınlanmaya para verme. Etkinlik ekranından düşman sunucusuna böyle ışınlanırsın. Onaylamadan önce ekranın ışınlanmanın ücretsiz olduğunu söylediğinden her zaman emin ol.</p>
+    <ol>
+      <li><strong>VS</strong> düğmesine dokun.</li>
+      <li>Alttaki <strong>Düşman Avcısı</strong> (Enemy Buster) sekmesini aç. Soldan 4. sekmedir.</li>
+      <li><strong>Işınlan</strong>'a dokun.</li>
+      <li><strong>Profesyonel ipucu:</strong> bir yer seçmeden önce alttaki <strong>kırmızı X</strong> düğmesine dokun. Böylece çok daha fazla uzaklaştırıp etrafa bakabilir ve inmek için iyi bir yer bulabilirsin.</li>
+    </ol>
+    <p class="note">Düşman Avcısı Günü videosunda bunun nasıl yapılacağını herkese gösterdiği için <strong>MichaelWild</strong>'a teşekkürler! Kısa ve pratik Last Z rehberlerinin fazlası <a href="https://www.youtube.com/@LastZSSGuide" target="_blank" rel="noopener noreferrer">YouTube kanalında (@LastZSSGuide)</a>, ayrıca <a href="https://michaelwild.com/lastz/" target="_blank" rel="noopener noreferrer">hayran yapımı saha rehberinde</a> (İngilizce). Resmî bir oyun sitesi değildir; oyun ekranını kontrol et.</p>
+  </div>
+</section>
+
+<section id="volcano">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-volcano"/></svg><h2>Yanardağ Savaşı</h2></div>
+  <figure class="poster"><img src="assets/k-osmanli-savasci.webp" width="720" height="1280" loading="lazy" alt="Afiş: harabelerin arasında elinde hançerle duran, kalpaklı ve kürklü bir Osmanlı savaşçısı."></figure>
+  <p class="rule">Komutan giriş aralığını ve hedefini onaylamadan sefer gönderme.</p>
+  <div class="table-wrap"><table>
+    <thead><tr><th>Aşama</th><th>Harekete geçmeden önce kontrol et</th></tr></thead>
+    <tbody>
+      <tr><td>Önce</td><td>Aktif etkinlik kartında savaş tarihini, oyun saatine göre başlangıcı, süreyi ve giriş kurallarını doğrula.</td></tr>
+      <tr><td>Sırasında</td><td>Kalkan veya ışınlanma kullanmadan önce girdiğin bölgenin oyun kurallarını kontrol et. Değerli bir noktanın peşine tek başına düşme, komutanın hedefini takip et.</td></tr>
+      <tr><td>Sonra</td><td>Oyundaki ödül şartlarını kontrol et ve ittifakın sonraki turda tekrar etmesi veya değiştirmesi gereken bir şeyi bildir.</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note"><span class="test">OYUNDA DOĞRULA</span> Kesin saatler, eşikler ve harita kısıtlamaları eyaletimiz için doğrulanmadı.</p>
+</section>
+
+<section id="zombie-siege">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-volcano"/></svg><div><p class="eyebrow">Duvarı birlikte tut</p><h2>Zombi Kuşatması</h2></div></div>
+  <p><span class="test">DOĞRULA</span> Zombi dalgaları karargâhına saldırır. Bu ipuçları oyunculardan ve rehberlerden geliyor. Denemeden önce oyun ekranını kontrol et ve komutanına sor.</p>
+  <figure class="wide-art"><img src="assets/zombi-kusatma.webp" width="1000" height="913" loading="lazy" alt="Gözlüklü bir hayatta kalan nöbet tutarken dev, yanan bir zombi barikatı yıkıp geçiyor."></figure>
+  <p class="saga">Birlikte Yaşar, Öğrenir ve Uyum Sağlarız!</p>
+  <div class="guide-grid">
+    <article><h3>1. Önce kendini koru</h3><p>Kendi karargâhın güvende olana kadar askerlerini evde tut. Karargâhın düştüğünde (iki yenilgiden sonra) tüm boş dizilişlerini hâlâ savaşan takım arkadaşlarına yardıma gönder.</p></article>
+    <article><h3>2. Takviyeni iyi zamanla</h3><p>İlk 10–15 dalgada çok erken takviye gönderme. Güçlü askerler, düşük seviyeli oyuncuların puanlarını alabilir.</p></article>
+    <article><h3>3. İhtiyacı olana yardım et</h3><p>Yakındaki çevrim dışı oyunculara ve hâlâ savaşan zayıf müttefiklere odaklan.</p></article>
+    <article><h3>4. Dalgalar arasında iyileştir</h3><p>Yaralı takviyelerini turlar arasında iyileştir ki güçlü kalsınlar.</p></article>
+    <article><h3>5. İstenmeyen yardımı çıkar</h3><p>Birinin takviyesi istenmiyorsa ya da karargâhında puan çalıyorsa onu çıkarabilirsin.</p></article>
+  </div>
+</section>
+
+<section id="cheetah">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-sword"/></svg><div><p class="eyebrow">Kısa rehber</p><h2>Çita Eklentisi Yıldız Yükseltme</h2></div></div>
+  <p><span class="test">DOĞRULA</span> Bir oyuncunun kendi ekran görüntülerinden derlendi. Bazı notlar oyunda doğrulanmadı. Önce ucuz bir eklentiyle dene.</p>
+  <p class="saga">Önce yeşilleri yak. Emin değilsen morları sakla.</p>
+  <div class="guide-grid">
+    <article><h3>Nasıl çalışır?</h3><p>Bir eklentiyi, başka eklentileri (yem) <strong>yakarak</strong> yükseltirsin. Her yem deneyim verir. Çubuk dolunca yıldız yükselir ve değerler artar. Yanan eklentiler geri gelmez.</p></article>
+    <article><h3>Yemlerin değeri</h3><p>Yeşil ≈ 1.000 deneyim, mavi ≈ 5.000, mor ≈ 50.000. Mor en çok deneyimi verir; bu yüzden oyun onu yakmadan önce seni uyarır. <span class="test">DOĞRULA</span></p></article>
+    <article><h3>Güvenli rutin</h3><p>Taktik Eklenti sekmesi → eklentiye dokun → <strong>Yıldız Yükselt</strong>. Önce yeşil yemleri koy. Deneyim çubuğunu kontrol et. Gerekirse mavi ekle. Emin değilsen morları sakla. Sonra Yıldız Yükselt'e dokun.</p></article>
+    <article><h3>"Yüksek nadirlik" uyarısı</h3><p>Uyarı çıkarsa dur. Listede yakmak istemediğin bir mor veya turuncu var demektir. <strong>İptal</strong>'e dokun, listeyi kontrol et, sonra tekrar dene.</p></article>
+  </div>
+</section>
+
+<section id="grass-feeders">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-leaf"/></svg><div><p class="eyebrow">SVS (Sunucu vs Sunucu) ekip görevleri</p><h2>Çim Ekibi</h2></div></div>
+  <figure class="poster"><img src="assets/k-kovboy.webp" width="720" height="1280" loading="lazy" alt="Afiş: sular altındaki harabelerde kovboy şapkalı, silahlı bir hayatta kalan kadın."></figure>
+  <p class="rule">Çim Ekibi: SVS sırasında kalkanını açık tut ve Otomatik Katıl'ı açık tut.</p>
+  <p><strong>SVS</strong>, Sunucu vs Sunucu demektir. SVS sırasında ekip ikiye ayrılır: <strong>çim</strong> ekibi ve <strong>çamur</strong> ekibi. Çimdeysen <strong>Çim Ekibi</strong>'ndesin (Grass Feeders).</p>
+  <p>İki görev. İttifak için yapabileceğimizin en azı bu:</p>
+  <ul class="check">
+    <li><label><input type="checkbox"> Kalkanını açık tut.</label></li>
+    <li><label><input type="checkbox"> Otomatik Katıl'ı açık tut.</label></li>
+  </ul>
+  <p>Birlikte çalıştığımızda, planı bildiğimizde ve plana sadık kaldığımızda daha güçlüyüz.</p>
+  <p class="note"><span class="test">DOĞRULA</span> Güncel kalkan ve Otomatik Katıl kurallarını oyun ekranında kontrol et. Kimin çimde, kimin çamurda olduğunu komutan söyler.</p>
+</section>
+
+<section id="mud-team">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-flag"/></svg><div><p class="eyebrow">SVS (Sunucu vs Sunucu) ekip görevleri</p><h2>Çamur Ekibi</h2></div></div>
+  <figure class="poster"><img src="assets/k-kizil-maske.webp" width="720" height="1280" loading="lazy" alt="Afiş: kızıl alevlerin önünde maskeli, kılıçlı bir savaşçı."></figure>
+  <p class="rule">Çamur Ekibi: bayrağı koru, hedefleri tut ve çamurda savaş.</p>
+  <p><strong>Çamur</strong> (MUD), başkentin etrafındaki çamurlu alandır. Çamur ekibi gerçek savaşı orada verir.</p>
+  <ul>
+    <li><strong>Bayrağı koru.</strong></li>
+    <li><strong>Hedefleri tut.</strong></li>
+    <li><strong>Başkentin etrafındaki çamurda savaş.</strong></li>
+  </ul>
+  <p>Çim ekibi kalkanları ve Otomatik Katıl'ı açık tutar. Çamur ekibi hattı tutar. İki ekip de aynı planı izler.</p>
+  <p class="note"><span class="test">DOĞRULA</span> Kimin çamurda olduğunu, hangi hedeflerin tutulacağını ve bayrağı kimin koruyacağını komutan söyler. Güncel SVS kurallarını oyun ekranında kontrol et.</p>
+</section>
+
+<section id="stash">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-box"/></svg><div><p class="eyebrow">SVS için radar ödülleri</p><h2>Zula</h2></div></div>
+  <figure class="poster"><img src="assets/k-paltolu.webp" width="720" height="1280" loading="lazy" alt="Afiş: harabe bir sokakta uzun paltolu, silahlı bir adam."></figure>
+  <p class="rule">Zula: Radar ödüllerini yalnızca Pazartesi ve Cuma topla.</p>
+  <p>Diğer günlerde <strong>Tümünü Al</strong>'a (Claim All) dokunma. Ödüller birikmeye devam etsin. Pazartesi ve Cuma bozdur. Bu, SVS'de (Sunucu vs Sunucu) işimize yarar.</p>
+  <ul>
+    <li><strong>Oyuncu işareti:</strong> dokun. Kahramanın o oyuncuya yardıma gider. Bunu her gün yapabilirsin. Sonra işaret, kırmızı noktalı bir hazine sandığına dönüşür.</li>
+    <li><strong>Kırmızı noktalı sandık:</strong> bir ödül bekliyor. Toplama. Zulala.</li>
+    <li><strong>Pazartesi ve Cuma:</strong> <strong>Tümünü Al</strong>'a dokun ve hepsini topla.</li>
+    <li><strong>Helikopterler:</strong> radarında helikopter çıkarsa onu yap.</li>
+  </ul>
+  <p class="note">Başka bir günde ne yapacağından emin değil misin? Bir lidere sor.</p>
+</section>
+
+<section id="svs-mail">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-mail"/></svg><div><p class="eyebrow">Paylaşmaya hazır</p><h2>SVS ittifak postası</h2></div></div>
+  <p>Bunu oyun içi postaya kopyala. Göndermeden önce komutanı ve saati doldur.</p>
+  <label class="field-label" for="svsMail">Mesaj metni</label>
+  <textarea id="svsMail" rows="7" readonly>XOOX SVS (Sunucu vs Sunucu) | Komutan: [isim veya görev] | Başlangıç: [Kıyamet Saati]
+ÇİM EKİBİ: Kalkanını açık tut. Otomatik Katıl'ı açık tut.
+ÇAMUR EKİBİ: Bayrağı koru. Hedefleri tut. Başkentin etrafındaki çamurda savaş.
+HERKES: Planı bil. Plana sadık kal. Komutanı takip et.
+Birlikte çalıştığımızda daha güçlüyüz.</textarea>
+  <button class="btn" id="copySvsMail" type="button">SVS postasını kopyala</button>
+  <span class="note" id="svsCopyStatus" role="status" aria-live="polite"></span>
+</section>
+
+<section id="readiness">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-heart"/></svg><div><p class="eyebrow">Harcamadan veya göndermeden önce</p><h2>Kahramanlar, Kaynaklar ve Kalkanlar</h2></div></div>
+  <div class="guide-grid">
+    <article><svg class="c-icon" aria-hidden="true"><use href="#i-users"/></svg><h3>Kahramanlar ve dizilişler</h3><p>Belirli bir iş için ekip seç: ilk toplu saldırın, savunma ya da genel ilerleme. Grup bonusları ve yetenek açıklamaları için diziliş ekranına bak. Nadir malzeme harcamadan önce her seferinde tek bir şeyi değiştir ve oyun içi raporları karşılaştır.</p>
+      <figure class="counter-art">
+        <svg viewBox="0 0 360 290" role="img" aria-labelledby="ctr-title ctr-desc">
+          <title id="ctr-title">Grup üstünlük üçgeni</title>
+          <desc id="ctr-desc">Şafak Kanatları, Kan Gülü'nü yener. Kan Gülü, Düzen Muhafızları'nı yener. Düzen Muhafızları, Şafak Kanatları'nı yener.</desc>
+          <defs>
+            <marker id="ctr-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0l10 5-10 5z" fill="#ff4d55"/></marker>
+          </defs>
+          <g fill="none" stroke="#ff4d55" stroke-width="3.5" stroke-linecap="round" marker-end="url(#ctr-arrow)">
+            <path d="M206 97L282 203"/>
+            <path d="M262 240H98"/>
+            <path d="M78 203L154 97"/>
+          </g>
+          <g fill="#f2c46d" font-family="ui-monospace,monospace" font-size="13" font-weight="700" text-anchor="middle" letter-spacing="1">
+            <text x="180" y="170">YENER</text>
+          </g>
+          <g fill="#2a1416" stroke="#f2c46d" stroke-width="2.5">
+            <circle cx="180" cy="58" r="44"/><circle cx="310" cy="238" r="44"/><circle cx="50" cy="238" r="44"/>
+          </g>
+          <g fill="#fff4e0" font-family="system-ui,sans-serif" font-size="15" font-weight="700" text-anchor="middle">
+            <text x="180" y="54">Şafak</text><text x="180" y="72">Kanatları</text>
+            <text x="310" y="237">Kan</text><text x="310" y="256">Gülü</text>
+            <text x="50" y="237">Düzen</text><text x="50" y="256">Muhafızları</text>
+          </g>
+        </svg>
+        <figcaption class="note">Her ok, kaybeden grubu gösterir. Savaştan önce oyundaki eşleşmeyi kontrol et.</figcaption>
+      </figure>
+      <div class="table-wrap fit"><table>
+        <thead><tr><th>Grup</th><th>Yendiği grup</th></tr></thead>
+        <tbody>
+          <tr><td>Şafak Kanatları (Wings of Dawn)</td><td>Kan Gülü</td></tr>
+          <tr><td>Kan Gülü (Blood Rose)</td><td>Düzen Muhafızları</td></tr>
+          <tr><td>Düzen Muhafızları (Guard of Order)</td><td>Şafak Kanatları</td></tr>
+        </tbody>
+      </table></div>
+      <p class="note"><span class="test">DOĞRULA</span> Grup eşleşmeleri oyun güncellemeleriyle değişebilir. Savaştan önce oyunda gösterilen güncel eşleşme bilgisini teyit et. Grup üstünlüğünün bir rapordaki diğer her ayrıntıdan daha önemli olduğunu varsayma. Oyundaki Türkçe grup adları farklı olabilir.</p>
+    </article>
+    <article><svg class="c-icon" aria-hidden="true"><use href="#i-box"/></svg><h3>Kaynaklar ve yükseltmeler</h3><p>Bir sonraki yükseltmenin neye ihtiyaç duyduğunu yaz. Ekstra paket açmadan önce elinde ne olduğunu ve oyunun neyin korunduğunu söylediğini kontrol et. Düello için biriktiriyorsan, eşya harcamadan önce aktif puan kurallarını oku.</p></article>
+    <article><svg class="c-icon" aria-hidden="true"><use href="#i-shield-alert"/></svg><h3>Kalkanlar ve hastane kapasitesi</h3><p>Çevrim dışı olmadan veya bir savaşa katılmadan önce kalkan süresini, onu neyin bozabileceğini ve mevcut hastane kapasitesini kontrol et. Etkinlik süresini karşılayamıyorsan ya da daha fazla yaralı asker riski varsa komutana söyle ve varsa destek görevi al.</p></article>
+  </div>
+</section>
+
+<section id="rehberler">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-book"/></svg><div><p class="eyebrow">İttifak arşivinden</p><h2>Görsel Rehberler</h2></div></div>
+  <p>İttifakın paylaştığı oyun rehberi görselleri. Görseller İngilizcedir; kısa Türkçe özetleri altında. <span class="test">DOĞRULA</span> Sayılar ve saatler değişebilir, oyun ekranını kontrol et.</p>
+  <div class="guides">
+    <figure><img src="assets/rehber-yagma.webp" width="1000" height="987" loading="lazy" alt="Bounty Plundering Tips and Tricks başlıklı İngilizce yağma ipuçları infografiği."><figcaption><strong>Ödül yağması ipuçları:</strong> en iyi zamanda yağmala, merkezdeki hedeflere bak, eyalet kurallarını kontrol et.</figcaption></figure>
+    <figure><img src="assets/rehber-oncelikler.webp" width="1000" height="1003" loading="lazy" alt="Daily Priorities and How to Maximize Your Points başlıklı İngilizce günlük öncelikler infografiği."><figcaption><strong>Günlük öncelikler:</strong> puanını en üst düzeye çıkarmak için her günün önceliklerini takip et.</figcaption></figure>
+  </div>
+</section>
+
+<section id="karakterler">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-users"/></svg><div><p class="eyebrow">Son Zombi Hayatta Kalan</p><h2>XOOX Karakter Galerisi</h2></div></div>
+  <p>İttifakın Last Z karakter afişleri. Yana kaydır.</p>
+  <div class="gal tall" data-n="13">
+    <div class="gal-track" tabindex="0" aria-label="Karakter afişleri. Yana kaydır.">
+      <figure><img src="assets/k-son-zombi.webp" width="720" height="1280" loading="lazy" alt="Son Zombi Hayatta Kalan afişi: iki kılıçlı goril savaşçı. 1 / 13"></figure>
+      <figure><img src="assets/k-last-z.webp" width="720" height="720" loading="lazy" alt="Last Z Survivor afişi: elinde şişe tutan sakallı hayatta kalan. 2 / 13"></figure>
+      <figure><img src="assets/k-kurbaga.webp" width="720" height="720" loading="lazy" alt="Son Zombi Hayatta Kalan şapkalı, sopalı kaslı kurbağa. 3 / 13"></figure>
+      <figure><img src="assets/k-ejderha.webp" width="720" height="720" loading="lazy" alt="Ejderha ve alevler önünde zırhlı asker. 4 / 13"></figure>
+      <figure><img src="assets/k-osmanli-savasci.webp" width="720" height="1280" loading="lazy" alt="Kalpaklı Osmanlı savaşçısı. 5 / 13"></figure>
+      <figure><img src="assets/k-kilicli.webp" width="720" height="1280" loading="lazy" alt="Çift kılıçlı uzun saçlı savaşçı. 6 / 13"></figure>
+      <figure><img src="assets/k-kizil-maske.webp" width="720" height="1280" loading="lazy" alt="Kızıl alevler önünde maskeli savaşçı. 7 / 13"></figure>
+      <figure><img src="assets/k-kovboy.webp" width="720" height="1280" loading="lazy" alt="Kovboy şapkalı hayatta kalan kadın. 8 / 13"></figure>
+      <figure><img src="assets/k-yelekli.webp" width="720" height="1280" loading="lazy" alt="Taktik yelekli, sopalı hayatta kalan. 9 / 13"></figure>
+      <figure><img src="assets/k-paltolu.webp" width="720" height="1280" loading="lazy" alt="Uzun paltolu silahlı adam. 10 / 13"></figure>
+      <figure><img src="assets/k-gezgin.webp" width="720" height="1280" loading="lazy" alt="Harabelerde yürüyen sakallı savaşçı. 11 / 13"></figure>
+      <figure><img src="assets/k-okcu.webp" width="720" height="1280" loading="lazy" alt="Yeşil kukuletalı okçu. 12 / 13"></figure>
+      <figure><img src="assets/k-sehir.webp" width="720" height="1280" loading="lazy" alt="Yıkık şehirde oturan genç hayatta kalan. 13 / 13"></figure>
+    </div>
+    <div class="gal-bar">
+      <button type="button" class="gprev" aria-label="Önceki afiş">&#8249;</button>
+      <div class="gal-count" aria-live="polite">Kaydır &#8594; <strong class="gnum">1</strong> / 13</div>
+      <button type="button" class="gnext" aria-label="Sonraki afiş">&#8250;</button>
+    </div>
+  </div>
+</section>
+
+<section id="handbook">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-clipboard"/></svg><div><p class="eyebrow">Kısa rehberler</p><h2>Hayatta Kalanın El Kitabı</h2></div></div>
+  <p>Günlük kontrol listesi, haftalık düzen, ödül görevleri, mülteciler, kahramanlar, araç parçaları, nişanlar ve daha fazlası. Herkes için kısa bölümler. İpuçlarının çoğu <span class="test">DOĞRULA</span> etiketlidir; oyun ekranını kontrol et.</p>
+  <p><a class="btn" href="pages/handbook.html">El Kitabını aç →</a></p>
+</section>
+
+<section id="lessons">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-clipboard"/></svg><div><p class="eyebrow">Üyeler tarafından test edildi</p><h2>Öğrendiklerimiz</h2></div></div>
+  <p>Oyunda test edip doğruladığımız şeyler. Buraya yalnızca doğrulanmış maddeler girer. Kısa ve basit.</p>
+  <div class="guide-grid">
+    <article>
+      <h3>Şanslı Gül güçlendirmesi çalışıyor</h3>
+      <p><strong>Denenen:</strong> Başka bir oyuncuya doğru sayıda sarı gül hediye etmek.</p>
+      <p><strong>Sonuç:</strong> Bir güçlendirme alırsın.</p>
+      <p><strong>Tekrar:</strong> Sayı değişir. Tahmin et ya da Saldırı Günü listesindeki Şanslı Gül takipçisine bak (hayran sitesi, resmî değil). Hediye etmeden önce güçlendirmeyi oyunda kontrol et.</p>
+      <a class="card-link" href="#attack">Şanslı Gül notunu gör</a>
+    </article>
+  </div>
+  <details><summary>Öğrendiklerimiz bölümüne ne girer?</summary><p>Doğrulanmış bir ders; oyun modunu, neyin denendiğini, oyunun ne gösterdiğini ve bir dahaki sefere neyin tekrarlanacağını belirtir. İsimleri, koordinatları, üye istatistiklerini ve özel bilgi içeren ekran görüntülerini dışarıda bırak.</p><p>Test edilmemiş bir iddia test sırasında kalır. Görüşler fikir olarak etiketlenir. Bir dersin mi var? Aşağıdaki öneri bölümünden gönder.</p></details>
+</section>
+
+<section id="reference">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-list"/></svg><div><p class="eyebrow">Elinin altında olsun</p><h2>Sözlük</h2></div></div>
+  <dl class="glossary"><div><dt>Karargâh (HQ)</dt><dd>Ana üssün.</dd></div><div><dt>Toplu saldırı (Rally)</dt><dd>Bir oyuncunun başlattığı koordineli grup saldırısı.</dd></div><div><dt>Keşif (Scout)</dt><dd>Harekete geçmeden önce hedefi oyunda kontrol etmek.</dd></div><div><dt>Yağma (Plunder)</dt><dd>Oyun içi bir hamleyle kaynak almak. Güncel etkinlik ve XOOX kurallarına uy.</dd></div><div><dt>Farm</dt><dd>Bu rehberde, kaynak için tekrar tekrar saldırmak anlamında XOOX kısaltması.</dd></div><div><dt>Tanklar</dt><dd>Bu rehberde, saldırmak için karargâhtan çıkan düşman seferleri anlamında XOOX kısaltması; bir birim türü değildir.</dd></div><div><dt>F1</dt><dd>Bu rehberde birinci diziliş. O yuvada hangi ekibin olduğunu kontrol et.</dd></div><div><dt>Komutan (Caller)</dt><dd>Grubun sıradaki hamlesini koordine eden kişi.</dd></div><div><dt>Kıyamet Saati</dt><dd>Oyunun saati (Apocalypse Time). Etkinlik saatleri buna göre yazılır.</dd></div></dl>
+  <details><summary>Bu sayfadaki bir kural etkinlik ekranımla çelişirse?</summary><p>Mekanikler ve zamanlama için aktif oyun ekranını kullan. İttifakın kime saldırabileceği konusunda XOOX kuralına uy. İkisinden biri belirsizse bekle ve komutana sor.</p></details>
+</section>
+
+<section id="grow">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-trend"/></svg><h2>İttifakı Büyüt</h2></div>
+  <figure class="poster"><img src="assets/k-last-z.webp" width="720" height="720" loading="lazy" alt="Last Z Survivor afişi: harabelerin önünde sakallı bir hayatta kalan."></figure>
+  <ul>
+    <li>İttifakı doldurmak istiyoruz. Katılım kuralı: <strong>Karargâh Seviye 20+</strong>.</li>
+    <li>Oynayan ve aktif olan arkadaşlarını davet et. Türkçe konuşan bir ittifakız.</li>
+    <li>Arkadaşın karargâh 20'nin altındaysa önce seviye atlamasına yardım et, sonra getir.</li>
+    <li>Nazik ol. Yeni oyunculara öğret. Öğrendiklerini paylaş.</li>
+  </ul>
+</section>
+
+<section id="feedback">
+  <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-chat"/></svg><h2>Bir iyileştirme öner</h2></div>
+  <figure class="poster"><img src="assets/k-kurbaga.webp" width="720" height="720" loading="lazy" alt="Afiş: Son Zombi Hayatta Kalan şapkalı, sopalı kaslı bir kurbağa."></figure>
+  <p>Değişen bir kural ya da test edilmesi gereken bir ipucu mu buldun? İnceleme için öneri formunu kullan. Bu rehber gönderilenleri göstermez.</p>
+  <p class="note">Ekranı veya modu, ne olduğunu ve neyi değiştireceğini yaz. Oyuncu isimlerini, koordinatları ve hesap bilgilerini yazma.</p>
+  <a class="btn" id="formBtn" hidden>Öneri formunu aç</a>
+  <p class="note" id="feedbackStatus">Gizli öneri formu henüz etkin değil. Şimdilik önerilerini ittifak sohbetinde bir R4'e veya R5'e ilet.</p>
+</section>
+
+</main>
+
+<footer>
+  <p>&lt;XOOX&gt; • Son Zombi Hayatta Kalan • Bu, hayranlar tarafından hazırlanmış bir ittifak rehberidir; resmî bir oyun sitesi değildir.</p>
+  <p>Diğer rehberler: <a href="pages/handbook.html">Hayatta Kalanın El Kitabı</a> • <a href="https://michaelwild.com/lastz/" target="_blank" rel="noopener noreferrer">MichaelWild'ın hayran yapımı saha rehberi</a></p>
+  <p>Son güncelleme: <span id="updated">11 Aralık 2026</span></p>
+</footer>
+
+<script>
+(function(){
+  var gs=document.querySelectorAll('.gal');
+  for(var k=0;k<gs.length;k++)(function(g){
+    var t=g.querySelector('.gal-track'),n=g.querySelector('.gnum'),c=+g.getAttribute('data-n')||1;
+    function w(){return t.clientWidth+9.6}
+    function go(d){t.scrollBy({left:d*w(),behavior:'smooth'})}
+    g.querySelector('.gprev').onclick=function(){go(-1)};
+    g.querySelector('.gnext').onclick=function(){go(1)};
+    t.addEventListener('scroll',function(){n.textContent=Math.min(c,Math.round(t.scrollLeft/w())+1)},{passive:true});
+  })(gs[k]);
+})();
+</script>
+<script>
+  /* Sahip ayarı: yalnızca rehber sahibine ait bir Google Formu'nun yanıtlayıcı (responder) bağlantısını kullan.
+     Herkese açık yanıt özetlerini kapalı tut, yanıtlara başka kimseye erişim verme. */
+  var FORM_LINK = "";
+
+  (function(){
+    if (!FORM_LINK) return;
+    try {
+      var url = new URL(FORM_LINK);
+      var shortForm = url.hostname === "forms.gle" && url.pathname.length > 1;
+      var directForm = url.hostname === "docs.google.com" && /^\/forms\/d\/e\/[^/]+\/viewform\/?$/.test(url.pathname);
+      if (url.protocol !== "https:" || url.username || url.password || url.port || (!shortForm && !directForm)) return;
+      var f = document.getElementById("formBtn");
+      f.href = url.href; f.target = "_blank"; f.rel = "noopener noreferrer"; f.hidden = false;
+      document.getElementById("feedbackStatus").textContent = "XOOX öneri formu yeni sekmede açılır. Ad ve e-posta alanlarını boş bırakabilirsin.";
+    } catch(e){}
+  })();
+
+  function wireCopy(buttonId, fieldId, statusId){
+    document.getElementById(buttonId).addEventListener("click", async function(){
+      var field = document.getElementById(fieldId);
+      var status = document.getElementById(statusId);
+      try {
+        if (!navigator.clipboard) throw new Error("Pano kullanılamıyor");
+        await navigator.clipboard.writeText(field.value);
+        status.textContent = "Kopyalandı. İttifak postasına yapıştır.";
+      } catch(e) {
+        field.focus(); field.select();
+        status.textContent = "Metin seçildi. Ctrl+C'ye bas veya telefonunun Kopyala menüsünü kullan.";
+      }
+    });
+  }
+  wireCopy("copyAllianceMail", "allianceMail", "mailCopyStatus");
+  wireCopy("copySvsMail", "svsMail", "svsCopyStatus");
+
+  document.getElementById("printChecklist").addEventListener("click", function(){ window.print(); });
+
+  /* Saldırı Günü bölümü ekrandayken yüzen düğmeyi gizle */
+  (function(){
+    var fab = document.getElementById("attackFab");
+    var target = document.getElementById("attack");
+    if (!fab || !target || !("IntersectionObserver" in window)) return;
+    try {
+      var io = new IntersectionObserver(function(entries){
+        entries.forEach(function(entry){ fab.classList.toggle("is-hidden", entry.isIntersecting); });
+      }, { rootMargin: "-40% 0px -40% 0px" });
+      io.observe(target);
+    } catch(e){}
+  })();
+
+  /* İşaretleri yalnızca bu telefonda kaydet */
+  (function(){
+    var boxes = document.querySelectorAll(".check input[type=checkbox]");
+    var KEY = "xoox-checks-v1";
+    var saved = {};
+    try {
+      var decoded = JSON.parse(localStorage.getItem(KEY) || "{}");
+      if (decoded && typeof decoded === "object" && !Array.isArray(decoded)) saved = decoded;
+    } catch(e){}
+    boxes.forEach(function(b, i){
+      b.checked = !!saved[i];
+      b.addEventListener("change", function(){
+        saved[i] = b.checked;
+        try { localStorage.setItem(KEY, JSON.stringify(saved)); } catch(e){}
+      });
+    });
+    document.getElementById("resetChecks").addEventListener("click", function(){
+      boxes.forEach(function(b){ b.checked = false; });
+      saved = {};
+      try { localStorage.removeItem(KEY); } catch(e){}
+    });
+  })();
+
+  /* Arka plan döngüsü (sessiz, bulanık): yalnızca cihazı ve bağlantısı uygun olanlar için */
+  (function(){
+    try{
+      var v=document.getElementById('heroVideo');
+      if(!v)return;
+      var c=navigator.connection||{};
+      if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+      if(c.saveData||/(^|-)2g$/.test(c.effectiveType||''))return;
+      var src=v.dataset.mp4; if(!src)return;
+      v.src=src;
+      v.addEventListener('playing',function(){v.classList.add('on');document.documentElement.classList.add('vid');});
+      var p=v.play();if(p&&p.catch)p.catch(function(){});
+      /* Sesli fragman oynarken arka planı duraklat */
+      var t=document.getElementById('trailer');
+      if(t){
+        t.addEventListener('play',function(){if(!v.paused)v.pause();});
+        function resume(){if(v.paused&&v.src){var q=v.play();if(q&&q.catch)q.catch(function(){});}}
+        t.addEventListener('pause',resume);t.addEventListener('ended',resume);
+      }
+    }catch(e){}
+  })();
+
+  /* Arama çubuğu: yalnızca sayfanın kendi bölümlerinde arar. Takip yok, hiçbir şey gönderilmez. */
+  (function(){
+    var form=document.getElementById('sform'),q=document.getElementById('sq'),box=document.getElementById('sres');
+    if(!form||!q||!box)return;
+    var idx=null;
+    function low(s){return s.toLocaleLowerCase('tr');}
+    function fold(s){return low(s).replace(/ı/g,'i').replace(/ğ/g,'g').replace(/ü/g,'u').replace(/ş/g,'s').replace(/ö/g,'o').replace(/ç/g,'c').replace(/â/g,'a').replace(/î/g,'i').replace(/û/g,'u');}
+    function build(){
+      idx=[].map.call(document.querySelectorAll('main>section[id]'),function(sec){
+        var h=sec.querySelector('h2'),clone=sec.cloneNode(true);
+        [].forEach.call(clone.querySelectorAll('textarea,script,style,svg,button,video'),function(n){n.remove();});
+        [].forEach.call(clone.querySelectorAll('p,h2,h3,li,div,td,th,label,figure'),function(n){n.appendChild(document.createTextNode(' '));});
+        var text=clone.textContent.replace(/\s+/g,' ').trim();
+        return{id:sec.id,title:h?h.textContent.trim():sec.id,text:text,ft:fold(h?h.textContent:''),fx:fold(text)};
+      });
+    }
+    function askLink(){
+      var f=document.getElementById('formBtn'),href=f&&!f.hidden&&f.href?f.href:'';
+      var d=document.createElement('div');d.className='ask';
+      var p=document.createElement('p');p.textContent='Hâlâ bir sorun mu var? Bize söyle. Soruların, birlikte büyüdükçe bu rehberi geliştirmemize yardım eder.';d.appendChild(p);
+      if(href){var a=document.createElement('a');a.href=href;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Soru sor veya öneri gönder';d.appendChild(a);}
+      return d;
+    }
+    function snippet(t,w){
+      var i=fold(t).indexOf(w);if(i<0)return t.slice(0,90);
+      var a=Math.max(0,i-35),b=Math.min(t.length,i+75);
+      return (a>0?'…':'')+t.slice(a,b)+(b<t.length?'…':'');
+    }
+    var skip=' bir ve ile ne nasil neden nerede kim mi mu mi ben sen biz bu su o icin de da ki gibi daha cok en ama veya ya '.split(' ');
+    var alias={tp:['isinlan'],isinlanma:['isinlan'],vs:['svs','duello'],svs:['svs'],kg:['karargah'],hq:['karargah'],us:['karargah'],kalkan:['kalkan'],tank:['tank'],camur:['camur'],cim:['cim'],katil:['katilim','davet'],kural:['kural'],kurallar:['kural'],posta:['posta'],mail:['posta'],zombi:['zombi kusatmasi'],radar:['radar','zula'],video:['fragman'],fragman:['fragman'],cita:['cita','eklenti'],eklenti:['eklenti'],gul:['sanli gul','gul'],duello:['duello'],pazartesi:['pazartesi'],sali:['sali'],carsamba:['carsamba'],persembe:['persembe'],cuma:['cuma'],cumartesi:['cumartesi'],pazar:['pazar'],yeni:['ilk haftan','baslangic'],baslangic:['ilk haftan']};
+    function run(){
+      var raw=fold(q.value.trim());
+      box.textContent='';
+      if(raw.length<2){box.hidden=true;return;}
+      if(!idx)build();
+      var words=raw.replace(/[^a-z0-9\s'-]/g,' ').split(/\s+/).filter(Boolean),hits=[];
+      var terms=words.filter(function(w){return skip.indexOf(w)<0;});
+      if(!terms.length)terms=words;
+      if(!terms.length){box.hidden=true;return;}
+      var groups=terms.map(function(w){
+        var alts=[w];
+        if(alias[w])alts=alts.concat(alias[w]);
+        var stem=w.replace(/(lari|leri|lar|ler|nin|nun|in|un|i|u|a|e)$/,'');
+        if(stem.length>=3&&stem!==w)alts.push(stem);
+        return alts;
+      });
+      idx.forEach(function(s){
+        var score=0,all=true;
+        groups.forEach(function(g){var inT=false,inX=false;g.forEach(function(w){if(s.ft.indexOf(w)>-1)inT=true;if(s.fx.indexOf(w)>-1)inX=true;});if(!inT&&!inX)all=false;score+=(inT?5:0)+(inX?1:0);});
+        if(all)hits.push({s:s,score:score});
+      });
+      hits.sort(function(a,b){return b.score-a.score;});
+      hits.slice(0,6).forEach(function(h){
+        var a=document.createElement('a');a.className='hit';a.href='#'+h.s.id;
+        var t=document.createElement('span');t.className='t';t.textContent=h.s.title;
+        var x=document.createElement('span');x.className='x';x.textContent=snippet(h.s.text,groups[0][0]);
+        a.appendChild(t);a.appendChild(x);
+        a.addEventListener('click',function(){box.hidden=true;q.blur();});
+        box.appendChild(a);
+      });
+      if(!hits.length){var n=document.createElement('p');n.className='none';n.textContent='“'+q.value.trim()+'” için sonuç yok.';box.appendChild(n);}
+      box.appendChild(askLink());
+      box.hidden=false;
+    }
+    q.addEventListener('input',run);
+    form.addEventListener('submit',function(e){e.preventDefault();run();});
+    q.addEventListener('keydown',function(e){if(e.key==='Escape'){box.hidden=true;}});
+    document.addEventListener('pointerdown',function(e){if(!box.hidden&&!box.contains(e.target)&&!form.contains(e.target))box.hidden=true;});
+  })();
+</script>
+</body>
+</html>

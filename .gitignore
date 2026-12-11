@@ -1,0 +1,5 @@
+# Ham medya ve taslaklar yerelde kalır. Sitede yalnızca assets/ yayınlanır.
+/*.mp4
+/*.zip
+/src/
+/out/
