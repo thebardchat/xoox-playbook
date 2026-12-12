@@ -270,7 +270,7 @@
   /* Zombie Siege clip */
   .clip{position:relative;margin:.9rem auto;max-width:34rem;border:1px solid var(--line);border-radius:.8rem;overflow:hidden;background:#000}
   .clip img,.clip video{display:block;width:100%;height:auto}
-  .clip .play{position:absolute;inset:0;width:100%;border:0;padding:0;background:transparent;cursor:pointer;color:#fff}
+  .clip .play{position:relative;display:block;aspect-ratio:1000/913;width:100%;border:0;padding:0;background:transparent;cursor:pointer;color:#fff}
   .clip .play img{position:absolute;inset:0;height:100%;object-fit:cover}
   .clip .go{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:.5rem;min-height:3.2rem;padding:.6rem 1.3rem;border-radius:999px;border:2px solid #ffe9a8;background:linear-gradient(180deg,#ff4d5e,#c4162a);font:800 1.05rem/1 inherit;font-family:inherit;box-shadow:0 6px 24px #000c;white-space:nowrap}
   .clip .play:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
@@ -314,8 +314,6 @@
 <style>
   :root{--bg:#0b0708;--card:#160c0eee;--panel:#110909;--line:#4d2a2b;--text:#fff6f0;--muted:#dcc4bf;--accent:#ff4d55;--gold:#f2c46d}
   body{background:radial-gradient(ellipse at 15% 0%,#3a0f14 0%,transparent 55%),var(--bg)}
-  .header-video{filter:blur(16px) brightness(.38) saturate(1.2);transform:scale(1.15)}
-  .header-video.on{opacity:.95}
   header{background:linear-gradient(100deg,#120709f2 0%,#160a0cc4 48%,#2a0b1066 100%),url(assets/hero-bg.jpg) center 30%/cover #120709}
   html.vid header{background:linear-gradient(100deg,#0b0506cc 0%,#0b050688 55%,transparent 100%)}
   .logo .banner{width:clamp(3.6rem,9vw,5rem);height:auto;border-radius:.4rem;box-shadow:0 6px 22px #000a,0 0 0 1px #f2c46d55}
@@ -372,6 +370,7 @@
 <video class="header-video" id="heroVideo" autoplay muted loop playsinline preload="none" aria-hidden="true" tabindex="-1" data-mp4="assets/trailer-bg.mp4"></video>
 <a class="skip" href="#main">Rehbere geç</a>
 <header>
+  <button type="button" class="snd" id="heroSnd" hidden>&#128266; Sesi Aç</button>
   <div class="hero">
     <div>
       <div class="logo">
@@ -724,7 +723,13 @@ Dost bir üsse saldırı varsa konumu ve varış süresini ittifak sohbetine yaz
 <section id="zombie-siege">
   <div class="section-head"><svg class="h-icon" aria-hidden="true"><use href="#i-volcano"/></svg><div><p class="eyebrow">Duvarı birlikte tut</p><h2>Zombi Kuşatması</h2></div></div>
   <p><span class="test">DOĞRULA</span> Zombi dalgaları karargâhına saldırır. Bu ipuçları oyunculardan ve rehberlerden geliyor. Denemeden önce oyun ekranını kontrol et ve komutanına sor.</p>
-  <figure class="wide-art"><img src="assets/zombi-kusatma.webp" width="1000" height="913" loading="lazy" alt="Gözlüklü bir hayatta kalan nöbet tutarken dev, yanan bir zombi barikatı yıkıp geçiyor."></figure>
+  <figure class="clip" id="siegeClip">
+    <button type="button" class="play" id="siegePlay" aria-label="Zombi Kuşatması klibini sesli oynat">
+      <img src="assets/zombie-siege.jpg" width="1000" height="913" loading="lazy" alt="Gözlüklü bir hayatta kalan nöbet tutarken dev, yanan bir zombi barikatı yıkıp geçiyor.">
+      <span class="go">&#9654; Klibi izle (sesli)</span>
+    </button>
+    <figcaption>Sesli izlemek için dokun.</figcaption>
+  </figure>
   <p class="saga">Birlikte Yaşar, Öğrenir ve Uyum Sağlarız!</p>
   <div class="guide-grid">
     <article><h3>1. Önce kendini koru</h3><p>Kendi karargâhın güvende olana kadar askerlerini evde tut. Karargâhın düştüğünde (iki yenilgiden sonra) tüm boş dizilişlerini hâlâ savaşan takım arkadaşlarına yardıma gönder.</p></article>
@@ -1034,7 +1039,10 @@ Birlikte çalıştığımızda daha güçlüyüz.</textarea>
       if(c.saveData||/(^|-)2g$/.test(c.effectiveType||''))return;
       var src=v.dataset.mp4; if(!src)return;
       v.src=src;
-      v.addEventListener('playing',function(){v.classList.add('on');document.documentElement.classList.add('vid');});
+      var b=document.getElementById('heroSnd');
+      /* Tarayıcılar sese yalnızca dokunuştan sonra izin verir; Sesi Aç düğmesi o dokunuştur. */
+      b.addEventListener('click',function(){v.muted=false;v.volume=1;var u=v.play();if(u&&u.catch)u.catch(function(){});if(b.parentNode)b.parentNode.removeChild(b);});
+      v.addEventListener('playing',function(){v.classList.add('on');document.documentElement.classList.add('vid');if(v.muted&&b.parentNode)b.hidden=false;});
       var p=v.play();if(p&&p.catch)p.catch(function(){});
       /* Sesli fragman oynarken arka planı duraklat */
       var t=document.getElementById('trailer');
@@ -1044,6 +1052,23 @@ Birlikte çalıştığımızda daha güçlüyüz.</textarea>
         t.addEventListener('pause',resume);t.addEventListener('ended',resume);
       }
     }catch(e){}
+  })();
+
+  /* Zombi Kuşatması klibi: dokununca sesli oynar; arka plan videosu bu sırada durur. */
+  (function(){
+    var btn=document.getElementById('siegePlay'),fig=document.getElementById('siegeClip');
+    if(!btn||!fig)return;
+    btn.addEventListener('click',function(){
+      var bg=document.getElementById('heroVideo');
+      var v=document.createElement('video');
+      v.src='assets/zombie-siege.mp4';v.controls=true;v.autoplay=true;v.playsInline=true;v.setAttribute('playsinline','');
+      v.poster='assets/zombie-siege.jpg';v.preload='auto';
+      function resume(){if(bg&&bg.paused&&bg.src&&!v.seeking){var q=bg.play();if(q&&q.catch)q.catch(function(){});}}
+      v.addEventListener('play',function(){if(bg&&!bg.paused)bg.pause();});
+      v.addEventListener('pause',resume);v.addEventListener('ended',resume);
+      fig.replaceChild(v,btn);
+      var q=v.play();if(q&&q.catch)q.catch(function(){});
+    });
   })();
 
   /* Arama çubuğu: yalnızca sayfanın kendi bölümlerinde arar. Takip yok, hiçbir şey gönderilmez. */

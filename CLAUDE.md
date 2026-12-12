@@ -18,5 +18,5 @@ Public GitHub Pages site for the **<XOOX>** alliance in *Last Z: Survival Shoote
 
 ## Media
 - `assets/xoox-fragman.mp4`: 720x1280 web encode of MOVIE MAKER's v2 clean-audio trailer (with sound, controls).
-- `assets/trailer-bg.mp4`: muted 540x960 loop used as a blurred ambient page background.
+- `assets/trailer-bg.mp4`: 540x960 loop with sound used as the page background; starts muted, Sesi Aç button unmutes.
 - Raw sources live outside the repo (box: /workspace/xoox-playbook/src/, Drive folder "xoox-playbook"). Keep the repo lean: resize to WebP before adding.
